@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|c:\\users\\hp\\source\\repos\\foodapp\\foodapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|solutionrelative:foodapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|c:\\users\\hp\\source\\repos\\foodapp\\foodapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|solutionrelative:foodapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|c:\\users\\hp\\source\\repos\\foodapp\\foodapp\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|solutionrelative:foodapp\\models\\food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|c:\\users\\hp\\source\\repos\\foodapp\\foodapp\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|solutionrelative:foodapp\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|c:\\users\\hp\\source\\repos\\foodapp\\foodapp\\controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|solutionrelative:foodapp\\controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|c:\\users\\hp\\source\\repos\\foodapp\\foodapp\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|solutionrelative:foodapp\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|c:\\users\\hp\\source\\repos\\foodapp\\foodapp\\data\\fooddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|solutionrelative:foodapp\\data\\fooddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|c:\\users\\hp\\source\\repos\\foodapp\\foodapp\\migrations\\20250910072750_food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|solutionrelative:foodapp\\migrations\\20250910072750_food.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|c:\\users\\hp\\source\\repos\\foodapp\\foodapp\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|solutionrelative:foodapp\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|c:\\users\\hp\\source\\repos\\foodapp\\foodapp\\migrations\\20250910073743_foods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E100D24-984D-48F3-B811-534996F0EFAF}|FoodApp\\FoodApp.csproj|solutionrelative:foodapp\\migrations\\20250910073743_foods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "FoodApp\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Controllers\\CartController.cs",
+              "RelativeToolTip": "FoodApp\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T12:33:44.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250910073743_foods.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Migrations\\20250910073743_foods.cs",
+              "RelativeDocumentMoniker": "FoodApp\\Migrations\\20250910073743_foods.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Migrations\\20250910073743_foods.cs",
+              "RelativeToolTip": "FoodApp\\Migrations\\20250910073743_foods.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T07:37:44.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Program.cs",
+              "RelativeDocumentMoniker": "FoodApp\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Program.cs",
+              "RelativeToolTip": "FoodApp\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T07:18:10.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FoodController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Controllers\\FoodController.cs",
+              "RelativeDocumentMoniker": "FoodApp\\Controllers\\FoodController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Controllers\\FoodController.cs",
+              "RelativeToolTip": "FoodApp\\Controllers\\FoodController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T07:31:29.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250910072750_food.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Migrations\\20250910072750_food.cs",
+              "RelativeDocumentMoniker": "FoodApp\\Migrations\\20250910072750_food.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Migrations\\20250910072750_food.cs",
+              "RelativeToolTip": "FoodApp\\Migrations\\20250910072750_food.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T07:27:51.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\appsettings.json",
+              "RelativeDocumentMoniker": "FoodApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\appsettings.json",
+              "RelativeToolTip": "FoodApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-10T07:18:23.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FoodDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Data\\FoodDbContext.cs",
+              "RelativeDocumentMoniker": "FoodApp\\Data\\FoodDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Data\\FoodDbContext.cs",
+              "RelativeToolTip": "FoodApp\\Data\\FoodDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T07:12:09.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Models\\Orders.cs",
+              "RelativeDocumentMoniker": "FoodApp\\Models\\Orders.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Models\\Orders.cs",
+              "RelativeToolTip": "FoodApp\\Models\\Orders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T07:10:51.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "FoodApp\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Models\\CartItem.cs",
+              "RelativeToolTip": "FoodApp\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T07:10:13.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Food.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Models\\Food.cs",
+              "RelativeDocumentMoniker": "FoodApp\\Models\\Food.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\FoodApp\\FoodApp\\Models\\Food.cs",
+              "RelativeToolTip": "FoodApp\\Models\\Food.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T07:07:14.168Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

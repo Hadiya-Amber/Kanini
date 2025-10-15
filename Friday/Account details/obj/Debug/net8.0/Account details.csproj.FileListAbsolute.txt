@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\Friday\Account details\bin\Debug\net8.0\Account details.exe
+C:\Users\HP\Source\Repos\Friday\Account details\bin\Debug\net8.0\Account details.deps.json
+C:\Users\HP\Source\Repos\Friday\Account details\bin\Debug\net8.0\Account details.runtimeconfig.json
+C:\Users\HP\Source\Repos\Friday\Account details\bin\Debug\net8.0\Account details.dll
+C:\Users\HP\Source\Repos\Friday\Account details\bin\Debug\net8.0\Account details.pdb
+C:\Users\HP\Source\Repos\Friday\Account details\obj\Debug\net8.0\Account details.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\Friday\Account details\obj\Debug\net8.0\Account details.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\Friday\Account details\obj\Debug\net8.0\Account details.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\Friday\Account details\obj\Debug\net8.0\Account details.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\Friday\Account details\obj\Debug\net8.0\Account details.dll
+C:\Users\HP\Source\Repos\Friday\Account details\obj\Debug\net8.0\refint\Account details.dll
+C:\Users\HP\Source\Repos\Friday\Account details\obj\Debug\net8.0\Account details.pdb
+C:\Users\HP\Source\Repos\Friday\Account details\obj\Debug\net8.0\Account details.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\Friday\Account details\obj\Debug\net8.0\ref\Account details.dll

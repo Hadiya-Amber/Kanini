@@ -1,0 +1,16 @@
+.card {
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.border-success {
+  border-width: 2px !important;
+}
+
+.dropdown-toggle::after {
+  display: none;
+}

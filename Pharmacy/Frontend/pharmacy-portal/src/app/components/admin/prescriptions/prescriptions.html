@@ -1,0 +1,100 @@
+<div class="container-fluid" style="background: #F4F6F8; min-height: 100vh; padding: 2rem 0;">
+  <div class="row"> 
+    <div class="col-12">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold" style="color: #37474F;"><i class="bi bi-file-medical me-3" style="color: #43A047;"></i>Prescription Management</h2>
+        <!-- <div class="badge" style="background: #43A047; font-size: 0.9rem; padding: 8px 16px;">Admin Dashboard</div> -->
+      </div>
+    
+      <!-- Filter Controls -->
+      <div class="card border-0 shadow-sm mb-4">
+        <div class="card-body p-4">
+          <div class="row align-items-end">
+            <div class="col-md-4">
+              <label class="form-label fw-semibold" style="color: #37474F;">Filter by Status:</label>
+              <select class="form-select" [(ngModel)]="selectedStatus" (change)="onStatusFilterChange()" style="border: 2px solid #E0E7FF; border-radius: 12px;">
+                <option value="all">All Prescriptions</option>
+                <option value="0">Pending</option>
+                <option value="1">Approved</option>
+                <option value="2">Rejected</option>
+              </select>
+            </div>
+            <div class="col-md-8 d-flex justify-content-end">
+              <button class="btn" (click)="loadPrescriptions()" [disabled]="loading" style="background: #0288D1; color: white; border-radius: 12px; padding: 12px 24px; font-weight: 500;">
+                <span *ngIf="loading" class="spinner-border spinner-border-sm me-2"></span>
+                <i *ngIf="!loading" class="bi bi-arrow-clockwise me-2"></i>Refresh Data
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+      <!-- Prescriptions Table -->
+      <div class="card border-0 shadow-sm mt-4">
+        <div class="card-header border-0" style="background: linear-gradient(135deg, #43A047, #66BB6A); color: white;">
+          <h5 class="mb-0 fw-bold"><i class="bi bi-table me-2"></i>Prescription Records</h5>
+        </div>
+        <div class="card-body p-0 pt-3">
+          <div class="table-responsive">
+            <table class="table table-hover mb-0">
+        <thead style="background: #43A047 !important;">
+          <tr>
+            <th style="color: white !important; background: #43A047 !important; border: none !important; padding: 16px;">User ID</th>
+            <th style="color: white !important; background: #43A047 !important; border: none !important; padding: 16px;">Prescription File</th>
+            <th style="color: white !important; background: #43A047 !important; border: none !important; padding: 16px;">Status</th>
+            <th style="color: white !important; background: #43A047 !important; border: none !important; padding: 16px;">Submitted Date</th>
+            <th style="color: white !important; background: #43A047 !important; border: none !important; padding: 16px;">Customer Email</th>
+            <th style="color: white !important; background: #43A047 !important; border: none !important; padding: 16px;">User Notes</th>
+            <th style="color: white !important; background: #43A047 !important; border: none !important; padding: 16px;">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let prescription of filteredPrescriptions">
+            <td>{{ prescription.userId }}</td>
+            <td>{{ getCleanFileName(prescription.fileName) }}</td>
+            <td>
+              <span [class]="getStatusBadgeClass(prescription)">
+                {{ getStatusText(prescription) }}
+              </span>
+            </td>
+            <td>{{ prescription.uploadedDate | date:'short' }}</td>
+            <td>{{ prescription.userEmail || '-' }}</td>
+            <td>{{ prescription.notes || '-' }}</td>
+            <td>
+              <div class="btn-group" role="group">
+                <button class="btn btn-sm btn-outline-primary me-1" 
+                        (click)="downloadPrescription(prescription.id)"
+                        title="View File">
+                  <i class="bi bi-eye"></i>
+                </button>
+                <!-- Pharmacist Actions: Accept/Reject -->
+                <button *ngIf="isPharmacist && prescription.status === 'Pending'" 
+                        class="btn btn-sm btn-outline-success" 
+                        (click)="approvePrescription(prescription.id)"
+                        title="Accept">
+                  <i class="bi bi-check-circle"></i>
+                </button>
+                <button *ngIf="isPharmacist && prescription.status === 'Pending'" 
+                        class="btn btn-sm btn-outline-danger" 
+                        (click)="rejectPrescription(prescription.id)"
+                        title="Reject">
+                  <i class="bi bi-x-circle"></i>
+                </button>
+
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      
+            <div *ngIf="filteredPrescriptions.length === 0" class="text-center py-5">
+              <i class="bi bi-inbox" style="font-size: 3rem; color: #37474F; opacity: 0.3;"></i>
+              <p class="text-muted mt-3 mb-0">No prescriptions found for the selected filter.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div style="padding-bottom: 120px;"></div>

@@ -1,0 +1,69 @@
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.csproj.AssemblyReference.cache
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Services.deps.json
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Services.dll
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Services.pdb
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Core.dll
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Infrastructure.dll
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Core.pdb
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Infrastructure.pdb
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePh.B1FDE5EA.Up2Date
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.dll
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\refint\OnlinePharmacyPortal.Services.dll
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.pdb
+C:\Users\HP\Source\Repos\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\ref\OnlinePharmacyPortal.Services.dll
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Services.deps.json
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Services.dll
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Services.pdb
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Core.dll
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Infrastructure.dll
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Core.pdb
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Infrastructure.pdb
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.csproj.AssemblyReference.cache
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.GeneratedMSBuildEditorConfig.editorconfig
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.AssemblyInfoInputs.cache
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.AssemblyInfo.cs
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.csproj.CoreCompileInputs.cache
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePh.B1FDE5EA.Up2Date
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.dll
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\refint\OnlinePharmacyPortal.Services.dll
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.pdb
+F:\kanini\OnlinePharmacyPortal\OnlinePharmacyPortal.Services\obj\Debug\net8.0\ref\OnlinePharmacyPortal.Services.dll
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Services.deps.json
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Services.dll
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Services.pdb
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Core.dll
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Infrastructure.dll
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Core.pdb
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Infrastructure.pdb
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.csproj.AssemblyReference.cache
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.AssemblyInfoInputs.cache
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.AssemblyInfo.cs
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.csproj.CoreCompileInputs.cache
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePh.B1FDE5EA.Up2Date
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.dll
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\refint\OnlinePharmacyPortal.Services.dll
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.pdb
+c:\Users\HP\Source\Repos\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\ref\OnlinePharmacyPortal.Services.dll
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Services.deps.json
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Services.dll
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Services.pdb
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Core.dll
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Infrastructure.dll
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Core.pdb
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\bin\Debug\net8.0\OnlinePharmacyPortal.Infrastructure.pdb
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.csproj.AssemblyReference.cache
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.GeneratedMSBuildEditorConfig.editorconfig
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.AssemblyInfoInputs.cache
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.AssemblyInfo.cs
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.csproj.CoreCompileInputs.cache
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.sourcelink.json
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePh.B1FDE5EA.Up2Date
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.dll
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\refint\OnlinePharmacyPortal.Services.dll
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\OnlinePharmacyPortal.Services.pdb
+F:\kanini backup\Pharmacy\Backend\OnlinePharmacyPortal.Services\obj\Debug\net8.0\ref\OnlinePharmacyPortal.Services.dll

@@ -1,0 +1,629 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\controllers\\restaurantscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\service\\restaurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\service\\restaurantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\repository\\restaurantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\repository\\restaurantrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6132CEA6-59DF-4AB9-A44C-DC66F5F2AE84}|RestaurantManagement.Tests\\RestaurantManagement.Tests.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restaurantmanagement.tests\\restauranttest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6132CEA6-59DF-4AB9-A44C-DC66F5F2AE84}|RestaurantManagement.Tests\\RestaurantManagement.Tests.csproj|solutionrelative:restaurantmanagement.tests\\restauranttest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6132CEA6-59DF-4AB9-A44C-DC66F5F2AE84}|RestaurantManagement.Tests\\RestaurantManagement.Tests.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restaurantmanagement.tests\\chefservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6132CEA6-59DF-4AB9-A44C-DC66F5F2AE84}|RestaurantManagement.Tests\\RestaurantManagement.Tests.csproj|solutionrelative:restaurantmanagement.tests\\chefservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\controllers\\diinfocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\controllers\\diinfocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\dto\\chefdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\dto\\chefdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\data\\restaurantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\data\\restaurantdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\dto\\restaurantdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\dto\\restaurantdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\utils\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\utils\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\interfaces\\inamedentityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\interfaces\\inamedentityrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\models\\chef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\models\\chef.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\service\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\service\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\repository\\chefrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\repository\\chefrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\service\\chefservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\service\\chefservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\interfaces\\itoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\interfaces\\itoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\interfaces\\ioperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\interfaces\\ioperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\migrations\\20250821131256_restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\migrations\\20250821131256_restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\models\\userrestaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\models\\userrestaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\controllers\\cuisinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\controllers\\cuisinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\controllers\\chefscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\controllers\\chefscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\service\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\service\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\repository\\cuisinerepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\repository\\cuisinerepository .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\service\\cuisineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\service\\cuisineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\dto\\cuisinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\dto\\cuisinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\restuarant management.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\restuarant management.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\service\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\models\\cuisine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\models\\cuisine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|c:\\users\\hp\\source\\repos\\restuarant management\\restuarant management\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C916A139-177F-419F-8533-C4891B6EA447}|Restuarant Management\\Restuarant Management.csproj|solutionrelative:restuarant management\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\DTO\\UserDTO.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\DTO\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\DTO\\UserDTO.cs",
+              "RelativeToolTip": "Restuarant Management\\DTO\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T07:23:19.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DiInfoController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Controllers\\DiInfoController.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Controllers\\DiInfoController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Controllers\\DiInfoController.cs",
+              "RelativeToolTip": "Restuarant Management\\Controllers\\DiInfoController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T08:44:26.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RestaurantTest.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\RestaurantManagement.Tests\\RestaurantTest.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement.Tests\\RestaurantTest.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\RestaurantManagement.Tests\\RestaurantTest.cs",
+              "RelativeToolTip": "RestaurantManagement.Tests\\RestaurantTest.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwEQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T09:21:32.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChefServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\RestaurantManagement.Tests\\ChefServiceTests.cs",
+              "RelativeDocumentMoniker": "RestaurantManagement.Tests\\ChefServiceTests.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\RestaurantManagement.Tests\\ChefServiceTests.cs",
+              "RelativeToolTip": "RestaurantManagement.Tests\\ChefServiceTests.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T05:11:48.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Program.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Program.cs",
+              "RelativeToolTip": "Restuarant Management\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:36:10.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RestaurantRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Repository\\RestaurantRepository.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Repository\\RestaurantRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Repository\\RestaurantRepository.cs",
+              "RelativeToolTip": "Restuarant Management\\Repository\\RestaurantRepository.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAwwCUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:37:31.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RestaurantService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Service\\RestaurantService.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Service\\RestaurantService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Service\\RestaurantService.cs",
+              "RelativeToolTip": "Restuarant Management\\Service\\RestaurantService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA5wC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:06:39.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RestaurantsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Controllers\\RestaurantsController.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Controllers\\RestaurantsController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Controllers\\RestaurantsController.cs",
+              "RelativeToolTip": "Restuarant Management\\Controllers\\RestaurantsController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwDMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T13:15:07.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Models\\User.cs",
+              "RelativeToolTip": "Restuarant Management\\Models\\User.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:04:47.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChefDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\DTO\\ChefDTO.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\DTO\\ChefDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\DTO\\ChefDTO.cs",
+              "RelativeToolTip": "Restuarant Management\\DTO\\ChefDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T11:50:26.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RestaurantDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Data\\RestaurantDbContext.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Data\\RestaurantDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Data\\RestaurantDbContext.cs",
+              "RelativeToolTip": "Restuarant Management\\Data\\RestaurantDbContext.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAwwCoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:26:24.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RestaurantDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\DTO\\RestaurantDTO.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\DTO\\RestaurantDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\DTO\\RestaurantDTO.cs",
+              "RelativeToolTip": "Restuarant Management\\DTO\\RestaurantDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T13:29:24.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Utils\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Utils\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Utils\\PasswordHasher.cs",
+              "RelativeToolTip": "Restuarant Management\\Utils\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T14:47:42.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "INamedEntityRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Interfaces\\INamedEntityRepository.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Interfaces\\INamedEntityRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Interfaces\\INamedEntityRepository.cs",
+              "RelativeToolTip": "Restuarant Management\\Interfaces\\INamedEntityRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:16:54.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "Restuarant Management\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:01:07.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Chef.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Models\\Chef.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Models\\Chef.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Models\\Chef.cs",
+              "RelativeToolTip": "Restuarant Management\\Models\\Chef.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:03:56.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\appsettings.json",
+              "RelativeDocumentMoniker": "Restuarant Management\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\appsettings.json",
+              "RelativeToolTip": "Restuarant Management\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-21T10:30:05.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ChefRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Repository\\ChefRepository.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Repository\\ChefRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Repository\\ChefRepository.cs",
+              "RelativeToolTip": "Restuarant Management\\Repository\\ChefRepository.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowD0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:11:48.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ChefService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Service\\ChefService.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Service\\ChefService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Service\\ChefService.cs",
+              "RelativeToolTip": "Restuarant Management\\Service\\ChefService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowA8AAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:18:08.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Service\\TokenService.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Service\\TokenService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Service\\TokenService.cs",
+              "RelativeToolTip": "Restuarant Management\\Service\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:26:15.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TokenController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Controllers\\TokenController.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Controllers\\TokenController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Controllers\\TokenController.cs",
+              "RelativeToolTip": "Restuarant Management\\Controllers\\TokenController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T07:50:14.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Models\\Restaurant.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Models\\Restaurant.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Models\\Restaurant.cs",
+              "RelativeToolTip": "Restuarant Management\\Models\\Restaurant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:00:31.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IToken.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Interfaces\\IToken.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Interfaces\\IToken.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Interfaces\\IToken.cs",
+              "RelativeToolTip": "Restuarant Management\\Interfaces\\IToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T11:05:58.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IOperation.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Interfaces\\IOperation.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Interfaces\\IOperation.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Interfaces\\IOperation.cs",
+              "RelativeToolTip": "Restuarant Management\\Interfaces\\IOperation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T08:54:47.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20250821131256_Restaurant.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Migrations\\20250821131256_Restaurant.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Migrations\\20250821131256_Restaurant.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Migrations\\20250821131256_Restaurant.cs",
+              "RelativeToolTip": "Restuarant Management\\Migrations\\20250821131256_Restaurant.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwLwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T13:12:56.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserRestaurant.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Models\\UserRestaurant.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Models\\UserRestaurant.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Models\\UserRestaurant.cs",
+              "RelativeToolTip": "Restuarant Management\\Models\\UserRestaurant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:05:10.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CuisinesController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Controllers\\CuisinesController.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Controllers\\CuisinesController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Controllers\\CuisinesController.cs",
+              "RelativeToolTip": "Restuarant Management\\Controllers\\CuisinesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T13:18:35.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ChefsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Controllers\\ChefsController.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Controllers\\ChefsController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Controllers\\ChefsController.cs",
+              "RelativeToolTip": "Restuarant Management\\Controllers\\ChefsController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T11:45:21.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Operation.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Service\\Operation.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Service\\Operation.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Service\\Operation.cs",
+              "RelativeToolTip": "Restuarant Management\\Service\\Operation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T09:02:56.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CuisineRepository .cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Repository\\CuisineRepository .cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Repository\\CuisineRepository .cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Repository\\CuisineRepository .cs",
+              "RelativeToolTip": "Restuarant Management\\Repository\\CuisineRepository .cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:19:06.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CuisineService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Service\\CuisineService.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Service\\CuisineService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Service\\CuisineService.cs",
+              "RelativeToolTip": "Restuarant Management\\Service\\CuisineService.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwBUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:20:01.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CuisineDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\DTO\\CuisineDTO.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\DTO\\CuisineDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\DTO\\CuisineDTO.cs",
+              "RelativeToolTip": "Restuarant Management\\DTO\\CuisineDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T11:51:31.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "Restuarant Management\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswDMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:12:21.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Restuarant Management\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T13:19:02.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Cuisine.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Models\\Cuisine.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Models\\Cuisine.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Models\\Cuisine.cs",
+              "RelativeToolTip": "Restuarant Management\\Models\\Cuisine.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T10:04:22.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Restuarant Management.http",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Restuarant Management.http",
+              "RelativeDocumentMoniker": "Restuarant Management\\Restuarant Management.http",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Restuarant Management.http",
+              "RelativeToolTip": "Restuarant Management\\Restuarant Management.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-23T18:18:04.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Service\\UserService.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\Service\\UserService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\Service\\UserService.cs",
+              "RelativeToolTip": "Restuarant Management\\Service\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:13:38.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "Restuarant Management\\DTO\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Restuarant Management\\Restuarant Management\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "Restuarant Management\\DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T12:01:42.308Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

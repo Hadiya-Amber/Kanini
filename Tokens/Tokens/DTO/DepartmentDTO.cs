@@ -1,0 +1,7 @@
+﻿namespace Tokens.DTO
+{
+    public class DepartmentDTO
+    {
+        public string? DeptName { get; set; }
+    }
+}

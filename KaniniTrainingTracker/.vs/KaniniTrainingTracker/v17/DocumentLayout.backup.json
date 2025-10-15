@@ -1,0 +1,347 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\services\\trainingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\services\\trainingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\repository\\trainingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\repository\\trainingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\services\\itrainingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\services\\itrainingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\repository\\itrainingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\repository\\itrainingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\pages\\sessionreport.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\pages\\sessionreport.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\pages\\sessionreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\pages\\sessionreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAEF60E4-23DC-41B6-9D3B-403E319F37F2}|TestProject\\KaniniTrainingTracker.Tests.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\testproject\\trainingservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAEF60E4-23DC-41B6-9D3B-403E319F37F2}|TestProject\\KaniniTrainingTracker.Tests.csproj|solutionrelative:testproject\\trainingservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\pages\\topscorers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\pages\\topscorers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\pages\\topscorers.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\pages\\topscorers.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\pages\\viewemployees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\pages\\viewemployees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\pages\\viewemployees.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\pages\\viewemployees.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EAEF60E4-23DC-41B6-9D3B-403E319F37F2}|TestProject\\KaniniTrainingTracker.Tests.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\testproject\\indexpagemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EAEF60E4-23DC-41B6-9D3B-403E319F37F2}|TestProject\\KaniniTrainingTracker.Tests.csproj|solutionrelative:testproject\\indexpagemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\models\\trainingsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\models\\trainingsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|c:\\users\\hp\\source\\repos\\kaninitrainingtracker\\kaninitrainingtracker\\models\\employeetrainingcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}|KaniniTrainingTracker\\KaniniTrainingTracker.csproj|solutionrelative:kaninitrainingtracker\\models\\employeetrainingcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrainingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Repository\\TrainingRepository.cs",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Repository\\TrainingRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Repository\\TrainingRepository.cs",
+              "RelativeToolTip": "KaniniTrainingTracker\\Repository\\TrainingRepository.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAowIgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:48:43.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainingService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Services\\TrainingService.cs",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Services\\TrainingService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Services\\TrainingService.cs",
+              "RelativeToolTip": "KaniniTrainingTracker\\Services\\TrainingService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAowCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:54:13.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\Index.cshtml",
+              "RelativeToolTip": "KaniniTrainingTracker\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T10:57:01.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ITrainingService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Services\\ITrainingService.cs",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Services\\ITrainingService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Services\\ITrainingService.cs",
+              "RelativeToolTip": "KaniniTrainingTracker\\Services\\ITrainingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:53:42.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITrainingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Repository\\ITrainingRepository.cs",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Repository\\ITrainingRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Repository\\ITrainingRepository.cs",
+              "RelativeToolTip": "KaniniTrainingTracker\\Repository\\ITrainingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:47:52.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SessionReport.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\SessionReport.cshtml.cs",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Pages\\SessionReport.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\SessionReport.cshtml.cs",
+              "RelativeToolTip": "KaniniTrainingTracker\\Pages\\SessionReport.cshtml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T05:58:01.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SessionReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\SessionReport.cshtml",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Pages\\SessionReport.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\SessionReport.cshtml",
+              "RelativeToolTip": "KaniniTrainingTracker\\Pages\\SessionReport.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAUwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T05:57:50.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TopScorers.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\TopScorers.cshtml",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Pages\\TopScorers.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\TopScorers.cshtml",
+              "RelativeToolTip": "KaniniTrainingTracker\\Pages\\TopScorers.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T05:54:14.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TrainingServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\TestProject\\TrainingServiceTests.cs",
+              "RelativeDocumentMoniker": "TestProject\\TrainingServiceTests.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\TestProject\\TrainingServiceTests.cs",
+              "RelativeToolTip": "TestProject\\TrainingServiceTests.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T05:16:12.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TopScorers.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\TopScorers.cshtml.cs",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Pages\\TopScorers.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\TopScorers.cshtml.cs",
+              "RelativeToolTip": "KaniniTrainingTracker\\Pages\\TopScorers.cshtml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T05:54:20.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Program.cs",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Program.cs",
+              "RelativeToolTip": "KaniniTrainingTracker\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:57:15.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IndexPageModelTests.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\TestProject\\IndexPageModelTests.cs",
+              "RelativeDocumentMoniker": "TestProject\\IndexPageModelTests.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\TestProject\\IndexPageModelTests.cs",
+              "RelativeToolTip": "TestProject\\IndexPageModelTests.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvx4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T05:24:18.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "KaniniTrainingTracker\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:56:45.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ViewEmployees.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\ViewEmployees.cshtml.cs",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Pages\\ViewEmployees.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\ViewEmployees.cshtml.cs",
+              "RelativeToolTip": "KaniniTrainingTracker\\Pages\\ViewEmployees.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T05:39:40.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ViewEmployees.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\ViewEmployees.cshtml",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Pages\\ViewEmployees.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Pages\\ViewEmployees.cshtml",
+              "RelativeToolTip": "KaniniTrainingTracker\\Pages\\ViewEmployees.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T05:39:33.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmployeeTrainingcs.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Models\\EmployeeTrainingcs.cs",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Models\\EmployeeTrainingcs.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Models\\EmployeeTrainingcs.cs",
+              "RelativeToolTip": "KaniniTrainingTracker\\Models\\EmployeeTrainingcs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:47:06.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\appsettings.json",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\appsettings.json",
+              "RelativeToolTip": "KaniniTrainingTracker\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-31T10:58:19.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Models\\Employee.cs",
+              "RelativeToolTip": "KaniniTrainingTracker\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:45:34.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TrainingSession.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Models\\TrainingSession.cs",
+              "RelativeDocumentMoniker": "KaniniTrainingTracker\\Models\\TrainingSession.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\KaniniTrainingTracker\\KaniniTrainingTracker\\Models\\TrainingSession.cs",
+              "RelativeToolTip": "KaniniTrainingTracker\\Models\\TrainingSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T10:46:33.339Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

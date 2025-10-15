@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\PracApp\PracApp\bin\Debug\net8.0\PracApp.exe
+C:\Users\HP\Source\Repos\PracApp\PracApp\bin\Debug\net8.0\PracApp.deps.json
+C:\Users\HP\Source\Repos\PracApp\PracApp\bin\Debug\net8.0\PracApp.runtimeconfig.json
+C:\Users\HP\Source\Repos\PracApp\PracApp\bin\Debug\net8.0\PracApp.dll
+C:\Users\HP\Source\Repos\PracApp\PracApp\bin\Debug\net8.0\PracApp.pdb
+C:\Users\HP\Source\Repos\PracApp\PracApp\obj\Debug\net8.0\PracApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\PracApp\PracApp\obj\Debug\net8.0\PracApp.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\PracApp\PracApp\obj\Debug\net8.0\PracApp.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\PracApp\PracApp\obj\Debug\net8.0\PracApp.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\PracApp\PracApp\obj\Debug\net8.0\PracApp.dll
+C:\Users\HP\Source\Repos\PracApp\PracApp\obj\Debug\net8.0\refint\PracApp.dll
+C:\Users\HP\Source\Repos\PracApp\PracApp\obj\Debug\net8.0\PracApp.pdb
+C:\Users\HP\Source\Repos\PracApp\PracApp\obj\Debug\net8.0\PracApp.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\PracApp\PracApp\obj\Debug\net8.0\ref\PracApp.dll

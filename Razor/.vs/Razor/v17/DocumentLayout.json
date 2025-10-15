@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\Razor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D09FEE55-38AE-406C-B4FE-BBCC01D7D6BE}|Razor\\Razor.csproj|c:\\users\\hp\\source\\repos\\razor\\razor\\pages\\students.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D09FEE55-38AE-406C-B4FE-BBCC01D7D6BE}|Razor\\Razor.csproj|solutionrelative:razor\\pages\\students.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D09FEE55-38AE-406C-B4FE-BBCC01D7D6BE}|Razor\\Razor.csproj|c:\\users\\hp\\source\\repos\\razor\\razor\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D09FEE55-38AE-406C-B4FE-BBCC01D7D6BE}|Razor\\Razor.csproj|solutionrelative:razor\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D09FEE55-38AE-406C-B4FE-BBCC01D7D6BE}|Razor\\Razor.csproj|c:\\users\\hp\\source\\repos\\razor\\razor\\pages\\students.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D09FEE55-38AE-406C-B4FE-BBCC01D7D6BE}|Razor\\Razor.csproj|solutionrelative:razor\\pages\\students.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D09FEE55-38AE-406C-B4FE-BBCC01D7D6BE}|Razor\\Razor.csproj|c:\\users\\hp\\source\\repos\\razor\\razor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D09FEE55-38AE-406C-B4FE-BBCC01D7D6BE}|Razor\\Razor.csproj|solutionrelative:razor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Razor\\Razor\\Program.cs",
+              "RelativeDocumentMoniker": "Razor\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Razor\\Razor\\Program.cs",
+              "RelativeToolTip": "Razor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T07:03:55.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Razor\\Razor\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Razor\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Razor\\Razor\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "Razor\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T07:04:13.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Students.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Razor\\Razor\\Pages\\Students.cshtml.cs",
+              "RelativeDocumentMoniker": "Razor\\Pages\\Students.cshtml.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Razor\\Razor\\Pages\\Students.cshtml.cs",
+              "RelativeToolTip": "Razor\\Pages\\Students.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T05:25:56.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Students.cshtml",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Razor\\Razor\\Pages\\Students.cshtml",
+              "RelativeDocumentMoniker": "Razor\\Pages\\Students.cshtml",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Razor\\Razor\\Pages\\Students.cshtml",
+              "RelativeToolTip": "Razor\\Pages\\Students.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T05:25:33.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+C:\Users\HP\Source\Repos\Project\Serialization\bin\Debug\net8.0\Serialization.exe
+C:\Users\HP\Source\Repos\Project\Serialization\bin\Debug\net8.0\Serialization.deps.json
+C:\Users\HP\Source\Repos\Project\Serialization\bin\Debug\net8.0\Serialization.runtimeconfig.json
+C:\Users\HP\Source\Repos\Project\Serialization\bin\Debug\net8.0\Serialization.dll
+C:\Users\HP\Source\Repos\Project\Serialization\bin\Debug\net8.0\Serialization.pdb
+C:\Users\HP\Source\Repos\Project\Serialization\bin\Debug\net8.0\Newtonsoft.Json.dll
+C:\Users\HP\Source\Repos\Project\Serialization\obj\Debug\net8.0\Serialization.csproj.AssemblyReference.cache
+C:\Users\HP\Source\Repos\Project\Serialization\obj\Debug\net8.0\Serialization.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\Project\Serialization\obj\Debug\net8.0\Serialization.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\Project\Serialization\obj\Debug\net8.0\Serialization.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\Project\Serialization\obj\Debug\net8.0\Serialization.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\Project\Serialization\obj\Debug\net8.0\Serializ.9D12218F.Up2Date
+C:\Users\HP\Source\Repos\Project\Serialization\obj\Debug\net8.0\Serialization.dll
+C:\Users\HP\Source\Repos\Project\Serialization\obj\Debug\net8.0\refint\Serialization.dll
+C:\Users\HP\Source\Repos\Project\Serialization\obj\Debug\net8.0\Serialization.pdb
+C:\Users\HP\Source\Repos\Project\Serialization\obj\Debug\net8.0\Serialization.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\Project\Serialization\obj\Debug\net8.0\ref\Serialization.dll

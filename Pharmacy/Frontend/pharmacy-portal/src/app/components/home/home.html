@@ -1,0 +1,131 @@
+<!-- Hero Section -->
+<div class="hero-section text-white rounded-4 p-5 mb-5" style="background: linear-gradient(135deg, #43A047 0%, #66BB6A 100%); box-shadow: 0 8px 32px rgba(67, 160, 71, 0.2);">
+  <div class="container-fluid py-4">
+    <div class="row align-items-center">
+      <div class="col-lg-8">
+        <h1 class="display-4 fw-bold mb-3">Your Health, Our Priority</h1>
+        <p class="fs-5 mb-4 opacity-90">Experience premium healthcare with MediTrust - India's most trusted online pharmacy platform</p>
+        <div class="d-flex gap-3 flex-wrap">
+          <button class="btn btn-light btn-lg px-4 py-3" routerLink="/medicines" style="color: #43A047; font-weight: 600; border-radius: 12px;">
+            <i class="bi bi-capsule me-2"></i>Shop Medicines
+          </button>
+          <button class="btn btn-outline-light btn-lg px-4 py-3" routerLink="/prescriptions" style="border-radius: 12px; font-weight: 600;">
+            <i class="bi bi-file-medical me-2"></i>Upload Prescription
+          </button>
+        </div>
+      </div>
+      <div class="col-lg-4 text-center">
+        <i class="bi bi-heart-pulse" style="font-size: 8rem; opacity: 0.3;"></i>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Category Carousel Section -->
+<div class="mb-5">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="fw-bold" style="color: #37474F;">Shop by Category</h2>
+    <a href="#" class="text-decoration-none" style="color: #0288D1; font-weight: 600;" routerLink="/categories">
+      View All <i class="bi bi-arrow-right ms-1"></i>
+    </a>
+  </div>
+  
+  <div class="row g-3">
+    <div class="col-lg-2 col-md-3 col-sm-4 col-6" *ngFor="let category of categories">
+      <div class="category-card text-center p-4 h-100" style="background: white; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); transition: all 0.3s ease; cursor: pointer;" 
+           (click)="navigateToCategory(category.id)" 
+           (mouseenter)="onCategoryHover($event)" 
+           (mouseleave)="onCategoryLeave($event)">
+        <div class="category-icon mb-3" style="width: 60px; height: 60px; background: linear-gradient(135deg, #43A047, #66BB6A); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+          <i class="bi bi-capsule text-white" style="font-size: 1.5rem;"></i>
+        </div>
+        <h6 class="fw-semibold mb-0" style="color: #37474F; font-size: 0.9rem;">{{ category.name }}</h6>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-4">
+  <!-- Features Cards -->
+  <div class="col-md-4">
+    <div class="card h-100 border-0" style="border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+      <div class="card-body text-center p-4">
+        <div class="icon-wrapper mb-3" style="width: 80px; height: 80px; background: linear-gradient(135deg, #43A047, #66BB6A); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+          <i class="bi bi-capsule-pill text-white" style="font-size: 2rem;"></i>
+        </div>
+        <h5 class="card-title fw-bold" style="color: #37474F;">Browse Medicines</h5>
+        <p class="card-text text-muted">Explore our wide range of medicines organized by categories with detailed information.</p>
+        <a href="#" class="btn" style="background: #0288D1; color: white; border-radius: 12px; font-weight: 600; padding: 12px 24px;" routerLink="/medicines">View Medicines</a>
+      </div>
+    </div>
+  </div>
+  
+  <div class="col-md-4">
+    <div class="card h-100 border-0" style="border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+      <div class="card-body text-center p-4">
+        <div class="icon-wrapper mb-3" style="width: 80px; height: 80px; background: linear-gradient(135deg, #FFC107, #FFD54F); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+          <i class="bi bi-file-medical text-white" style="font-size: 2rem;"></i>
+        </div>
+        <h5 class="card-title fw-bold" style="color: #37474F;">Upload Prescription</h5>
+        <p class="card-text text-muted">Upload your prescription for verification by our licensed pharmacists.</p>
+        <a href="#" class="btn" style="background: #66BB6A; color: white; border-radius: 12px; font-weight: 600; padding: 12px 24px;" routerLink="/prescriptions">Upload Now</a>
+      </div>
+    </div>
+  </div>
+  
+  <div class="col-md-4">
+    <div class="card h-100 border-0" style="border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.08);">
+      <div class="card-body text-center p-4">
+        <div class="icon-wrapper mb-3" style="width: 80px; height: 80px; background: linear-gradient(135deg, #0288D1, #42A5F5); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+          <i class="bi bi-cart-check text-white" style="font-size: 2rem;"></i>
+        </div>
+        <h5 class="card-title fw-bold" style="color: #37474F;">Track Orders</h5>
+        <p class="card-text text-muted">Monitor your order status from placement to delivery with real-time updates.</p>
+        <a href="#" class="btn" style="background: #FFC107; color: #37474F; border-radius: 12px; font-weight: 600; padding: 12px 24px;" routerLink="/orders">View Orders</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="row mt-5">
+  <div class="col-12">
+    <div class="card">
+      <div class="card-header">
+        <h5 class="mb-0">How It Works</h5>
+      </div>
+      <div class="card-body">
+        <div class="row text-center">
+          <div class="col-md-3">
+            <div class="mb-3">
+              <i class="bi bi-1-circle-fill display-5" style="color: var(--primary-teal);"></i>
+            </div>
+            <h6>Browse & Select</h6>
+            <p class="small text-muted">Browse medicines by category and add to cart</p>
+          </div>
+          <div class="col-md-3">
+            <div class="mb-3">
+              <i class="bi bi-2-circle-fill display-5" style="color: var(--secondary-violet);"></i>
+            </div>
+            <h6>Upload Prescription</h6>
+            <p class="small text-muted">Upload prescription for verification</p>
+          </div>
+          <div class="col-md-3">
+            <div class="mb-3">
+              <i class="bi bi-3-circle-fill display-5" style="color: var(--primary-teal);"></i>
+            </div>
+            <h6>Place Order</h6>
+            <p class="small text-muted">Complete your order after verification</p>
+          </div>
+          <div class="col-md-3">
+            <div class="mb-3">
+              <i class="bi bi-4-circle-fill display-5" style="color: var(--secondary-violet);"></i>
+            </div>
+            <h6>Receive Delivery</h6>
+            <p class="small text-muted">Get your medicines delivered safely</p>
+          </div>
+        </div>
+      </div>
+    <br><br><br><br>
+    </div>
+  </div>
+</div>

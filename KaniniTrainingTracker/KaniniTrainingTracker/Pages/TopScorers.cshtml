@@ -1,0 +1,29 @@
+﻿@page
+@model TopScorersModel
+@{
+    ViewData["Title"] = "Top 3 Scorers";
+}
+
+<h2>🏆 Top 3 Training Scorers</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Score</th>
+            <th>Session</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var record in Model.TopScorers)
+        {
+            <tr>
+                <td>@record.Employee.Name</td>
+                <td>@record.Employee.Department</td>
+                <td>@record.Score</td>
+                <td>@record.SessionTitle</td>
+            </tr>
+        }
+    </tbody>
+</table>

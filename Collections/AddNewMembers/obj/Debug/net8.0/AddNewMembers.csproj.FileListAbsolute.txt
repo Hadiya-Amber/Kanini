@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\obj\Debug\net8.0\AddNewMembers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\obj\Debug\net8.0\AddNewMembers.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\obj\Debug\net8.0\AddNewMembers.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\obj\Debug\net8.0\AddNewMembers.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\bin\Debug\net8.0\AddNewMembers.exe
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\bin\Debug\net8.0\AddNewMembers.deps.json
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\bin\Debug\net8.0\AddNewMembers.runtimeconfig.json
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\bin\Debug\net8.0\AddNewMembers.dll
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\bin\Debug\net8.0\AddNewMembers.pdb
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\obj\Debug\net8.0\AddNewMembers.dll
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\obj\Debug\net8.0\refint\AddNewMembers.dll
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\obj\Debug\net8.0\AddNewMembers.pdb
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\obj\Debug\net8.0\AddNewMembers.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\Collections\AddNewMembers\obj\Debug\net8.0\ref\AddNewMembers.dll

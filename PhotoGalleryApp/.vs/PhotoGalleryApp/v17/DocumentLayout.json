@@ -1,0 +1,274 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Album.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoGalleryApp\\Album.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\SignUp.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoGalleryApp\\SignUp.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AB387CE-9C98-43B5-BFEB-18442C3D6872}|PhotoGalleryApp\\PhotoGalleryApp.csproj|c:\\users\\hp\\source\\repos\\photogalleryapp\\photogalleryapp\\pages\\album.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{1AB387CE-9C98-43B5-BFEB-18442C3D6872}|PhotoGalleryApp\\PhotoGalleryApp.csproj|solutionrelative:photogalleryapp\\pages\\album.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AB387CE-9C98-43B5-BFEB-18442C3D6872}|PhotoGalleryApp\\PhotoGalleryApp.csproj|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\photogalleryapp\\pages\\album.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AB387CE-9C98-43B5-BFEB-18442C3D6872}|PhotoGalleryApp\\PhotoGalleryApp.csproj|solutionrelative:photogalleryapp\\pages\\album.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AB387CE-9C98-43B5-BFEB-18442C3D6872}|PhotoGalleryApp\\PhotoGalleryApp.csproj|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\photogalleryapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1AB387CE-9C98-43B5-BFEB-18442C3D6872}|PhotoGalleryApp\\PhotoGalleryApp.csproj|solutionrelative:photogalleryapp\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AB387CE-9C98-43B5-BFEB-18442C3D6872}|PhotoGalleryApp\\PhotoGalleryApp.csproj|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\photogalleryapp\\pages\\favourites.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AB387CE-9C98-43B5-BFEB-18442C3D6872}|PhotoGalleryApp\\PhotoGalleryApp.csproj|solutionrelative:photogalleryapp\\pages\\favourites.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Album.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoGalleryApp\\Album.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Login.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoGalleryApp\\Login.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1AB387CE-9C98-43B5-BFEB-18442C3D6872}|PhotoGalleryApp\\PhotoGalleryApp.csproj|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\photogalleryapp\\dal\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1AB387CE-9C98-43B5-BFEB-18442C3D6872}|PhotoGalleryApp\\PhotoGalleryApp.csproj|solutionrelative:photogalleryapp\\dal\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\SignUp.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoGalleryApp\\SignUp.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Photo.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoGalleryApp\\Photo.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoGalleryApp\\Home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoGalleryApp\\Login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoGalleryApp\\Login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Favourites.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoGalleryApp\\Favourites.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\SignUp.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoGalleryApp\\SignUp.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Album.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Pages\\Album.aspx",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\Pages\\Album.aspx",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Pages\\Album.aspx",
+              "RelativeToolTip": "PhotoGalleryApp\\Pages\\Album.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-07T16:57:12.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SignUp.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\SignUp.aspx",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\SignUp.aspx",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\SignUp.aspx",
+              "RelativeToolTip": "PhotoGalleryApp\\SignUp.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-14T16:35:00.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Album.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Album.aspx.cs",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\Album.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Album.aspx.cs",
+              "RelativeToolTip": "PhotoGalleryApp\\Album.aspx.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T18:26:51.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Album.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Album.aspx",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\Album.aspx",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Album.aspx",
+              "RelativeToolTip": "PhotoGalleryApp\\Album.aspx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-14T16:35:57.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SignUp.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\SignUp.aspx.cs",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\SignUp.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\SignUp.aspx.cs",
+              "RelativeToolTip": "PhotoGalleryApp\\SignUp.aspx.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAgwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T16:42:51.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Photo.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Photo.aspx",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\Photo.aspx",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Photo.aspx",
+              "RelativeToolTip": "PhotoGalleryApp\\Photo.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-14T16:36:15.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Web.config",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\Web.config",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Web.config",
+              "RelativeToolTip": "PhotoGalleryApp\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-07-14T16:38:02.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Home.aspx",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\Home.aspx",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Home.aspx",
+              "RelativeToolTip": "PhotoGalleryApp\\Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-14T16:35:40.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Login.aspx",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\Login.aspx",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Login.aspx",
+              "RelativeToolTip": "PhotoGalleryApp\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-14T16:35:28.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Album.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Pages\\Album.aspx.cs",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\Pages\\Album.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Pages\\Album.aspx.cs",
+              "RelativeToolTip": "PhotoGalleryApp\\Pages\\Album.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T07:30:07.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Login.aspx.designer.cs",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\Login.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Login.aspx.designer.cs",
+              "RelativeToolTip": "PhotoGalleryApp\\Login.aspx.designer.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T18:02:03.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Login.aspx.cs",
+              "RelativeToolTip": "PhotoGalleryApp\\Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T17:44:16.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Favourites.aspx",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Favourites.aspx",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\Favourites.aspx",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Favourites.aspx",
+              "RelativeToolTip": "PhotoGalleryApp\\Favourites.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-14T16:36:30.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SignUp.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\SignUp.aspx.designer.cs",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\SignUp.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\SignUp.aspx.designer.cs",
+              "RelativeToolTip": "PhotoGalleryApp\\SignUp.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T16:59:37.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Favourites.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Pages\\Favourites.aspx.cs",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\Pages\\Favourites.aspx.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\Pages\\Favourites.aspx.cs",
+              "RelativeToolTip": "PhotoGalleryApp\\Pages\\Favourites.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T07:30:11.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DBHelper.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\DAL\\DBHelper.cs",
+              "RelativeDocumentMoniker": "PhotoGalleryApp\\DAL\\DBHelper.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\PhotoGalleryApp\\PhotoGalleryApp\\DAL\\DBHelper.cs",
+              "RelativeToolTip": "PhotoGalleryApp\\DAL\\DBHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-14T16:40:07.056Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

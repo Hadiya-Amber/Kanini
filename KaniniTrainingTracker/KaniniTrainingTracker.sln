@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaniniTrainingTracker", "KaniniTrainingTracker\KaniniTrainingTracker.csproj", "{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KaniniTrainingTracker.Tests", "TestProject\KaniniTrainingTracker.Tests.csproj", "{EAEF60E4-23DC-41B6-9D3B-403E319F37F2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88B57963-F2C2-4EF6-8C1B-58F07F294CF0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EAEF60E4-23DC-41B6-9D3B-403E319F37F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EAEF60E4-23DC-41B6-9D3B-403E319F37F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EAEF60E4-23DC-41B6-9D3B-403E319F37F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EAEF60E4-23DC-41B6-9D3B-403E319F37F2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9354AAE1-4B31-475B-BF5F-99E979EF88E2}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,236 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|c:\\users\\hp\\source\\repos\\manytomany\\manytomany\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|c:\\users\\hp\\source\\repos\\manytomany\\manytomany\\models\\bookauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\models\\bookauthor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|c:\\users\\hp\\source\\repos\\manytomany\\manytomany\\models\\bookdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\models\\bookdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|c:\\users\\hp\\source\\repos\\manytomany\\manytomany\\services\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\services\\operation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|c:\\users\\hp\\source\\repos\\manytomany\\manytomany\\controllers\\didemocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\controllers\\didemocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|c:\\users\\hp\\source\\repos\\manytomany\\manytomany\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|c:\\users\\hp\\source\\repos\\manytomany\\manytomany\\migrations\\20250814100715_book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\migrations\\20250814100715_book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|c:\\users\\hp\\source\\repos\\manytomany\\manytomany\\controllers\\bookauthorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\controllers\\bookauthorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|c:\\users\\hp\\source\\repos\\manytomany\\manytomany\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|c:\\users\\hp\\source\\repos\\manytomany\\manytomany\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\controllers\\authorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|c:\\users\\hp\\source\\repos\\manytomany\\manytomany\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\models\\author.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|c:\\users\\hp\\source\\repos\\manytomany\\manytomany\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{31EBD4DC-CF84-47AB-B51B-208BEB66994B}|ManyToMany\\ManyToMany.csproj|solutionrelative:manytomany\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Migrations\\20250814100531_book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ManyToMany\\Migrations\\20250814100531_book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "ManyToMany\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAUwGAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:08:28.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Operation.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Services\\Operation.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Services\\Operation.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Services\\Operation.cs",
+              "RelativeToolTip": "ManyToMany\\Services\\Operation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T15:51:05.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthorsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Controllers\\AuthorsController.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Controllers\\AuthorsController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Controllers\\AuthorsController.cs",
+              "RelativeToolTip": "ManyToMany\\Controllers\\AuthorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:07:52.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Models\\BookDbContext.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Models\\BookDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Models\\BookDbContext.cs",
+              "RelativeToolTip": "ManyToMany\\Models\\BookDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T09:46:26.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookAuthor.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Models\\BookAuthor.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Models\\BookAuthor.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Models\\BookAuthor.cs",
+              "RelativeToolTip": "ManyToMany\\Models\\BookAuthor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T09:45:23.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Models\\Book.cs",
+              "RelativeToolTip": "ManyToMany\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T09:23:01.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Author.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Models\\Author.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Models\\Author.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Models\\Author.cs",
+              "RelativeToolTip": "ManyToMany\\Models\\Author.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T09:23:14.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250814100715_book.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Migrations\\20250814100715_book.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Migrations\\20250814100715_book.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Migrations\\20250814100715_book.cs",
+              "RelativeToolTip": "ManyToMany\\Migrations\\20250814100715_book.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:07:15.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Program.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Program.cs",
+              "RelativeToolTip": "ManyToMany\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAYwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T09:59:23.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DiDemoController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Controllers\\DiDemoController.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Controllers\\DiDemoController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Controllers\\DiDemoController.cs",
+              "RelativeToolTip": "ManyToMany\\Controllers\\DiDemoController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T15:53:29.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookAuthorsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Controllers\\BookAuthorsController.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Controllers\\BookAuthorsController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Controllers\\BookAuthorsController.cs",
+              "RelativeToolTip": "ManyToMany\\Controllers\\BookAuthorsController.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAowAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:09:06.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\appsettings.json",
+              "RelativeDocumentMoniker": "ManyToMany\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\appsettings.json",
+              "RelativeToolTip": "ManyToMany\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-14T10:06:34.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250814100531_book.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Migrations\\20250814100531_book.cs",
+              "RelativeDocumentMoniker": "ManyToMany\\Migrations\\20250814100531_book.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ManyToMany\\ManyToMany\\Migrations\\20250814100531_book.cs",
+              "RelativeToolTip": "ManyToMany\\Migrations\\20250814100531_book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T10:05:31.336Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\firstProject\firstProject\bin\Debug\net8.0\firstProject.exe
+C:\Users\HP\Source\Repos\firstProject\firstProject\bin\Debug\net8.0\firstProject.deps.json
+C:\Users\HP\Source\Repos\firstProject\firstProject\bin\Debug\net8.0\firstProject.runtimeconfig.json
+C:\Users\HP\Source\Repos\firstProject\firstProject\bin\Debug\net8.0\firstProject.dll
+C:\Users\HP\Source\Repos\firstProject\firstProject\bin\Debug\net8.0\firstProject.pdb
+C:\Users\HP\Source\Repos\firstProject\firstProject\obj\Debug\net8.0\firstProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\firstProject\firstProject\obj\Debug\net8.0\firstProject.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\firstProject\firstProject\obj\Debug\net8.0\firstProject.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\firstProject\firstProject\obj\Debug\net8.0\firstProject.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\firstProject\firstProject\obj\Debug\net8.0\firstProject.dll
+C:\Users\HP\Source\Repos\firstProject\firstProject\obj\Debug\net8.0\refint\firstProject.dll
+C:\Users\HP\Source\Repos\firstProject\firstProject\obj\Debug\net8.0\firstProject.pdb
+C:\Users\HP\Source\Repos\firstProject\firstProject\obj\Debug\net8.0\firstProject.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\firstProject\firstProject\obj\Debug\net8.0\ref\firstProject.dll

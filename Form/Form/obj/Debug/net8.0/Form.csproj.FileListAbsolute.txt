@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\Form\Form\bin\Debug\net8.0\Form.exe
+C:\Users\HP\Source\Repos\Form\Form\bin\Debug\net8.0\Form.deps.json
+C:\Users\HP\Source\Repos\Form\Form\bin\Debug\net8.0\Form.runtimeconfig.json
+C:\Users\HP\Source\Repos\Form\Form\bin\Debug\net8.0\Form.dll
+C:\Users\HP\Source\Repos\Form\Form\bin\Debug\net8.0\Form.pdb
+C:\Users\HP\Source\Repos\Form\Form\obj\Debug\net8.0\Form.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\Form\Form\obj\Debug\net8.0\Form.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\Form\Form\obj\Debug\net8.0\Form.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\Form\Form\obj\Debug\net8.0\Form.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\Form\Form\obj\Debug\net8.0\Form.dll
+C:\Users\HP\Source\Repos\Form\Form\obj\Debug\net8.0\refint\Form.dll
+C:\Users\HP\Source\Repos\Form\Form\obj\Debug\net8.0\Form.pdb
+C:\Users\HP\Source\Repos\Form\Form\obj\Debug\net8.0\Form.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\Form\Form\obj\Debug\net8.0\ref\Form.dll

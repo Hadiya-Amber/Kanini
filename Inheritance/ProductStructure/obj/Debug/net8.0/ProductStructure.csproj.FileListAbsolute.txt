@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\obj\Debug\net8.0\ProductStructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\obj\Debug\net8.0\ProductStructure.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\obj\Debug\net8.0\ProductStructure.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\obj\Debug\net8.0\ProductStructure.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\bin\Debug\net8.0\ProductStructure.exe
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\bin\Debug\net8.0\ProductStructure.deps.json
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\bin\Debug\net8.0\ProductStructure.runtimeconfig.json
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\bin\Debug\net8.0\ProductStructure.dll
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\bin\Debug\net8.0\ProductStructure.pdb
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\obj\Debug\net8.0\ProductStructure.dll
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\obj\Debug\net8.0\refint\ProductStructure.dll
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\obj\Debug\net8.0\ProductStructure.pdb
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\obj\Debug\net8.0\ProductStructure.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\Inheritance\ProductStructure\obj\Debug\net8.0\ref\ProductStructure.dll

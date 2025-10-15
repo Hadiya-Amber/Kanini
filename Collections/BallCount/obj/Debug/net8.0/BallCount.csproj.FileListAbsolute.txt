@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\Collections\BallCount\obj\Debug\net8.0\BallCount.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\Collections\BallCount\obj\Debug\net8.0\BallCount.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\Collections\BallCount\obj\Debug\net8.0\BallCount.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\Collections\BallCount\obj\Debug\net8.0\BallCount.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\Collections\BallCount\bin\Debug\net8.0\BallCount.exe
+C:\Users\HP\Source\Repos\Collections\BallCount\bin\Debug\net8.0\BallCount.deps.json
+C:\Users\HP\Source\Repos\Collections\BallCount\bin\Debug\net8.0\BallCount.runtimeconfig.json
+C:\Users\HP\Source\Repos\Collections\BallCount\bin\Debug\net8.0\BallCount.dll
+C:\Users\HP\Source\Repos\Collections\BallCount\bin\Debug\net8.0\BallCount.pdb
+C:\Users\HP\Source\Repos\Collections\BallCount\obj\Debug\net8.0\BallCount.dll
+C:\Users\HP\Source\Repos\Collections\BallCount\obj\Debug\net8.0\refint\BallCount.dll
+C:\Users\HP\Source\Repos\Collections\BallCount\obj\Debug\net8.0\BallCount.pdb
+C:\Users\HP\Source\Repos\Collections\BallCount\obj\Debug\net8.0\BallCount.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\Collections\BallCount\obj\Debug\net8.0\ref\BallCount.dll

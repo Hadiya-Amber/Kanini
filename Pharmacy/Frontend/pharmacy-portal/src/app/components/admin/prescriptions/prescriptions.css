@@ -1,0 +1,20 @@
+.badge {
+  font-size: 0.75em;
+}
+
+.btn-group .btn {
+  margin-right: 2px;
+}
+
+.table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+.text-muted {
+  font-style: italic;
+}

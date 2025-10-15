@@ -1,0 +1,56 @@
+﻿@model IEnumerable<TaskTrack.Models.TaskItem>
+
+@{
+    ViewData["Title"] = "All Tasks";
+}
+
+<div class="container mt-4">
+    <h2 class="text-primary mb-4">📋 My Task List</h2>
+
+    <div class="mb-3">
+        <a asp-action="Create" class="btn btn-success">➕ Add New Task</a>
+    </div>
+
+    <table class="table table-bordered table-hover shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>Title</th>
+                <th>Description</th>
+                <th>Due Date</th>
+                <th>Status</th>
+                <th>Priority</th>
+                <th style="width: 180px;">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                string priorityLabel = item.Priority switch
+                {
+                    1 => "High",
+                    2 => "Medium",
+                    3 => "Low",
+                    _ => "N/A"
+                };
+                string rowClass = item.Status switch
+                {
+                    "Done" => "table-success",
+                    "InProgress" => "table-warning",
+                    _ => ""
+                };
+                <tr class="@rowClass">
+                    <td>@item.Title</td>
+                    <td>@item.Description</td>
+                    <td>@item.DueDate.ToShortDateString()</td>
+                    <td><span class="badge bg-info text-dark">@item.Status</span></td>
+                    <td>@priorityLabel</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.TaskItemId" class="btn btn-sm btn-outline-primary">Edit</a>
+                        <a asp-action="Details" asp-route-id="@item.TaskItemId" class="btn btn-sm btn-outline-secondary">Details</a>
+                        <a asp-action="Delete" asp-route-id="@item.TaskItemId" class="btn btn-sm btn-outline-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

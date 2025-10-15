@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|c:\\users\\hp\\source\\repos\\solidprinciples\\solidprinciples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|solutionrelative:solidprinciples\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|c:\\users\\hp\\source\\repos\\solidprinciples\\solidprinciples\\orderfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|solutionrelative:solidprinciples\\orderfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|c:\\users\\hp\\source\\repos\\solidprinciples\\solidprinciples\\orderprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|solutionrelative:solidprinciples\\orderprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|c:\\users\\hp\\source\\repos\\solidprinciples\\solidprinciples\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|solutionrelative:solidprinciples\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|c:\\users\\hp\\source\\repos\\solidprinciples\\solidprinciples\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|solutionrelative:solidprinciples\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|c:\\users\\hp\\source\\repos\\solidprinciples\\solidprinciples\\orders\\storeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|solutionrelative:solidprinciples\\orders\\storeorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|c:\\users\\hp\\source\\repos\\solidprinciples\\solidprinciples\\orders\\pickuporder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|solutionrelative:solidprinciples\\orders\\pickuporder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|c:\\users\\hp\\source\\repos\\solidprinciples\\solidprinciples\\orders\\onlineorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|solutionrelative:solidprinciples\\orders\\onlineorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|c:\\users\\hp\\source\\repos\\solidprinciples\\solidprinciples\\interfaces\\iorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|solutionrelative:solidprinciples\\interfaces\\iorders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|c:\\users\\hp\\source\\repos\\solidprinciples\\solidprinciples\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|solutionrelative:solidprinciples\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|c:\\users\\hp\\source\\repos\\solidprinciples\\solidprinciples\\interfaces\\idatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24FB829E-98A7-4C10-A888-B5D012613975}|SolidPrinciples\\SolidPrinciples.csproj|solutionrelative:solidprinciples\\interfaces\\idatabaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderFactory.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\OrderFactory.cs",
+              "RelativeDocumentMoniker": "SolidPrinciples\\OrderFactory.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\OrderFactory.cs",
+              "RelativeToolTip": "SolidPrinciples\\OrderFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:44:20.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PickupOrder.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Orders\\PickupOrder.cs",
+              "RelativeDocumentMoniker": "SolidPrinciples\\Orders\\PickupOrder.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Orders\\PickupOrder.cs",
+              "RelativeToolTip": "SolidPrinciples\\Orders\\PickupOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:26:31.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IOrders.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Interfaces\\IOrders.cs",
+              "RelativeDocumentMoniker": "SolidPrinciples\\Interfaces\\IOrders.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Interfaces\\IOrders.cs",
+              "RelativeToolTip": "SolidPrinciples\\Interfaces\\IOrders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:23:56.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OnlineOrder.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Orders\\OnlineOrder.cs",
+              "RelativeDocumentMoniker": "SolidPrinciples\\Orders\\OnlineOrder.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Orders\\OnlineOrder.cs",
+              "RelativeToolTip": "SolidPrinciples\\Orders\\OnlineOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:26:02.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StoreOrder.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Orders\\StoreOrder.cs",
+              "RelativeDocumentMoniker": "SolidPrinciples\\Orders\\StoreOrder.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Orders\\StoreOrder.cs",
+              "RelativeToolTip": "SolidPrinciples\\Orders\\StoreOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:26:14.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "SolidPrinciples\\Services\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "SolidPrinciples\\Services\\DatabaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:27:25.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "SolidPrinciples\\Services\\EmailService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Services\\EmailService.cs",
+              "RelativeToolTip": "SolidPrinciples\\Services\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:27:46.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\OrderProcessor.cs",
+              "RelativeDocumentMoniker": "SolidPrinciples\\OrderProcessor.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\OrderProcessor.cs",
+              "RelativeToolTip": "SolidPrinciples\\OrderProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:28:05.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Program.cs",
+              "RelativeDocumentMoniker": "SolidPrinciples\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Program.cs",
+              "RelativeToolTip": "SolidPrinciples\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:14:40.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "SolidPrinciples\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "SolidPrinciples\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:25:46.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IDatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Interfaces\\IDatabaseService.cs",
+              "RelativeDocumentMoniker": "SolidPrinciples\\Interfaces\\IDatabaseService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\SolidPrinciples\\SolidPrinciples\\Interfaces\\IDatabaseService.cs",
+              "RelativeToolTip": "SolidPrinciples\\Interfaces\\IDatabaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:25:29.539Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+C:\Users\HP\Source\Repos\LibraryManagement\LibraryManagement\bin\Debug\net8.0\LibraryManagement.deps.json
+C:\Users\HP\Source\Repos\LibraryManagement\LibraryManagement\bin\Debug\net8.0\LibraryManagement.dll
+C:\Users\HP\Source\Repos\LibraryManagement\LibraryManagement\bin\Debug\net8.0\LibraryManagement.pdb
+C:\Users\HP\Source\Repos\LibraryManagement\LibraryManagement\obj\Debug\net8.0\LibraryManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\LibraryManagement\LibraryManagement\obj\Debug\net8.0\LibraryManagement.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\LibraryManagement\LibraryManagement\obj\Debug\net8.0\LibraryManagement.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\LibraryManagement\LibraryManagement\obj\Debug\net8.0\LibraryManagement.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\LibraryManagement\LibraryManagement\obj\Debug\net8.0\LibraryManagement.dll
+C:\Users\HP\Source\Repos\LibraryManagement\LibraryManagement\obj\Debug\net8.0\refint\LibraryManagement.dll
+C:\Users\HP\Source\Repos\LibraryManagement\LibraryManagement\obj\Debug\net8.0\LibraryManagement.pdb
+C:\Users\HP\Source\Repos\LibraryManagement\LibraryManagement\obj\Debug\net8.0\ref\LibraryManagement.dll

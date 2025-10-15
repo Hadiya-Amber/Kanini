@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\Friday\Friday\bin\Debug\net8.0\Friday.exe
+C:\Users\HP\Source\Repos\Friday\Friday\bin\Debug\net8.0\Friday.deps.json
+C:\Users\HP\Source\Repos\Friday\Friday\bin\Debug\net8.0\Friday.runtimeconfig.json
+C:\Users\HP\Source\Repos\Friday\Friday\bin\Debug\net8.0\Friday.dll
+C:\Users\HP\Source\Repos\Friday\Friday\bin\Debug\net8.0\Friday.pdb
+C:\Users\HP\Source\Repos\Friday\Friday\obj\Debug\net8.0\Friday.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\Friday\Friday\obj\Debug\net8.0\Friday.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\Friday\Friday\obj\Debug\net8.0\Friday.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\Friday\Friday\obj\Debug\net8.0\Friday.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\Friday\Friday\obj\Debug\net8.0\Friday.dll
+C:\Users\HP\Source\Repos\Friday\Friday\obj\Debug\net8.0\refint\Friday.dll
+C:\Users\HP\Source\Repos\Friday\Friday\obj\Debug\net8.0\Friday.pdb
+C:\Users\HP\Source\Repos\Friday\Friday\obj\Debug\net8.0\Friday.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\Friday\Friday\obj\Debug\net8.0\ref\Friday.dll

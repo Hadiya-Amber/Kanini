@@ -1,0 +1,378 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\service\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\service\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\models\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\models\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\interfaces\\idepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\interfaces\\idepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\interfaces\\itoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\interfaces\\itoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Migrations\\20250819063521_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ApiCodeFirst\\Migrations\\20250819063521_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\service\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\service\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\service\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\service\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\interfaces\\iemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\interfaces\\iemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\apicodefirst.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\apicodefirst.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\migrations\\20250813101600_college.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\migrations\\20250813101600_college.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\migrations\\20250819101314_role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\migrations\\20250819101314_role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|c:\\users\\hp\\source\\repos\\apicodefirst\\apicodefirst\\migrations\\20250819063807_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C25F3E2-68EB-44CE-808A-9F62C9B15B5E}|ApiCodeFirst\\ApiCodeFirst.csproj|solutionrelative:apicodefirst\\migrations\\20250819063807_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Program.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Program.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:19:29.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\appsettings.json",
+              "RelativeToolTip": "ApiCodeFirst\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-12T07:20:29.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:08:10.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Service\\TokenService.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Service\\TokenService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Service\\TokenService.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Service\\TokenService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwB4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T07:12:58.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TokenController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Controllers\\TokenController.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Controllers\\TokenController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Controllers\\TokenController.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Controllers\\TokenController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCsAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T07:26:47.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Models\\EmployeeDbContext.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Models\\EmployeeDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Models\\EmployeeDbContext.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Models\\EmployeeDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:16:41.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T06:44:00.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Models\\Department.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:15:01.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Models\\User.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T06:31:01.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250819101314_role.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Migrations\\20250819101314_role.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Migrations\\20250819101314_role.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Migrations\\20250819101314_role.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Migrations\\20250819101314_role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T10:13:14.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Interfaces\\IDepartment.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Interfaces\\IDepartment.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Interfaces\\IDepartment.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Interfaces\\IDepartment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T10:43:48.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Interfaces\\IEmployee.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Interfaces\\IEmployee.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Interfaces\\IEmployee.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Interfaces\\IEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T10:43:31.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwCsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T11:07:29.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Models\\Employee.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Models\\Employee.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T07:15:46.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IToken.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Interfaces\\IToken.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Interfaces\\IToken.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Interfaces\\IToken.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Interfaces\\IToken.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T07:11:36.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Service\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Service\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Service\\DepartmentService.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Service\\DepartmentService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAjwEIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T10:51:17.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20250819063521_user.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Migrations\\20250819063521_user.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Migrations\\20250819063521_user.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Migrations\\20250819063521_user.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Migrations\\20250819063521_user.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T06:35:21.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20250819063807_user.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Migrations\\20250819063807_user.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Migrations\\20250819063807_user.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Migrations\\20250819063807_user.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Migrations\\20250819063807_user.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T06:38:07.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Service\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Service\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Service\\EmployeeService.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Service\\EmployeeService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAUwEMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T10:50:57.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250813101600_college.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Migrations\\20250813101600_college.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Migrations\\20250813101600_college.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Migrations\\20250813101600_college.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Migrations\\20250813101600_college.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T10:16:00.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "ApiCodeFirst\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T09:33:19.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ApiCodeFirst.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\ApiCodeFirst.csproj",
+              "RelativeDocumentMoniker": "ApiCodeFirst\\ApiCodeFirst.csproj",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiCodeFirst\\ApiCodeFirst\\ApiCodeFirst.csproj",
+              "RelativeToolTip": "ApiCodeFirst\\ApiCodeFirst.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-12T09:35:43.867Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

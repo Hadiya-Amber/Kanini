@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF9E81B7-A37B-412E-963C-B3AC7460C023}|MVC\\MVC.csproj|c:\\users\\hp\\source\\repos\\mvc\\mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF9E81B7-A37B-412E-963C-B3AC7460C023}|MVC\\MVC.csproj|solutionrelative:mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF9E81B7-A37B-412E-963C-B3AC7460C023}|MVC\\MVC.csproj|c:\\users\\hp\\source\\repos\\mvc\\mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF9E81B7-A37B-412E-963C-B3AC7460C023}|MVC\\MVC.csproj|solutionrelative:mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF9E81B7-A37B-412E-963C-B3AC7460C023}|MVC\\MVC.csproj|c:\\users\\hp\\source\\repos\\mvc\\mvc\\models\\kaninitrainingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF9E81B7-A37B-412E-963C-B3AC7460C023}|MVC\\MVC.csproj|solutionrelative:mvc\\models\\kaninitrainingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF9E81B7-A37B-412E-963C-B3AC7460C023}|MVC\\MVC.csproj|c:\\users\\hp\\source\\repos\\mvc\\mvc\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF9E81B7-A37B-412E-963C-B3AC7460C023}|MVC\\MVC.csproj|solutionrelative:mvc\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF9E81B7-A37B-412E-963C-B3AC7460C023}|MVC\\MVC.csproj|c:\\users\\hp\\source\\repos\\mvc\\mvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF9E81B7-A37B-412E-963C-B3AC7460C023}|MVC\\MVC.csproj|solutionrelative:mvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF9E81B7-A37B-412E-963C-B3AC7460C023}|MVC\\MVC.csproj|c:\\users\\hp\\source\\repos\\mvc\\mvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF9E81B7-A37B-412E-963C-B3AC7460C023}|MVC\\MVC.csproj|solutionrelative:mvc\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\MVC\\MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\MVC\\MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T05:39:35.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\MVC\\MVC\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "MVC\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\MVC\\MVC\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "MVC\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:47:55.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\MVC\\MVC\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "MVC\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\MVC\\MVC\\Models\\Employee.cs",
+              "RelativeToolTip": "MVC\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:47:13.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\MVC\\MVC\\Program.cs",
+              "RelativeDocumentMoniker": "MVC\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\MVC\\MVC\\Program.cs",
+              "RelativeToolTip": "MVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:37:50.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\MVC\\MVC\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "MVC\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\MVC\\MVC\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "MVC\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:37:43.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KaniniTrainingDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\MVC\\MVC\\Models\\KaniniTrainingDbContext.cs",
+              "RelativeDocumentMoniker": "MVC\\Models\\KaniniTrainingDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\MVC\\MVC\\Models\\KaniniTrainingDbContext.cs",
+              "RelativeToolTip": "MVC\\Models\\KaniniTrainingDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBkAAACgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:37:19.035Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

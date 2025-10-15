@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\LibraryManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{365E710E-B365-4890-9D2B-9BFB00CCF86B}|NUnitTest\\NUnitTest.csproj|c:\\users\\hp\\source\\repos\\librarymanagement\\nunittest\\nunittests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365E710E-B365-4890-9D2B-9BFB00CCF86B}|NUnitTest\\NUnitTest.csproj|solutionrelative:nunittest\\nunittests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{365E710E-B365-4890-9D2B-9BFB00CCF86B}|NUnitTest\\NUnitTest.csproj|c:\\users\\hp\\source\\repos\\librarymanagement\\nunittest\\nunittest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{365E710E-B365-4890-9D2B-9BFB00CCF86B}|NUnitTest\\NUnitTest.csproj|solutionrelative:nunittest\\nunittest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B18C0CAF-50A5-4817-A432-B2FEAD6CBF1B}|XUnitTest\\XUnitTest.csproj|c:\\users\\hp\\source\\repos\\librarymanagement\\xunittest\\xunittests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B18C0CAF-50A5-4817-A432-B2FEAD6CBF1B}|XUnitTest\\XUnitTest.csproj|solutionrelative:xunittest\\xunittests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99689AF8-E2C6-4C18-AEFF-7DE8D86712D7}|LibraryManagement\\LibraryManagement.csproj|c:\\users\\hp\\source\\repos\\librarymanagement\\librarymanagement\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99689AF8-E2C6-4C18-AEFF-7DE8D86712D7}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99689AF8-E2C6-4C18-AEFF-7DE8D86712D7}|LibraryManagement\\LibraryManagement.csproj|c:\\users\\hp\\source\\repos\\librarymanagement\\librarymanagement\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99689AF8-E2C6-4C18-AEFF-7DE8D86712D7}|LibraryManagement\\LibraryManagement.csproj|solutionrelative:librarymanagement\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NUnitTest",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\LibraryManagement\\NUnitTest\\NUnitTest.csproj",
+              "RelativeDocumentMoniker": "NUnitTest\\NUnitTest.csproj",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\LibraryManagement\\NUnitTest\\NUnitTest.csproj",
+              "RelativeToolTip": "NUnitTest\\NUnitTest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-24T09:30:03.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "XUnitTests.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\LibraryManagement\\XUnitTest\\XUnitTests.cs",
+              "RelativeDocumentMoniker": "XUnitTest\\XUnitTests.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\LibraryManagement\\XUnitTest\\XUnitTests.cs",
+              "RelativeToolTip": "XUnitTest\\XUnitTests.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T07:00:21.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\LibraryManagement\\LibraryManagement\\BookService.cs",
+              "RelativeDocumentMoniker": "LibraryManagement\\BookService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\LibraryManagement\\LibraryManagement\\BookService.cs",
+              "RelativeToolTip": "LibraryManagement\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T06:58:14.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NUnitTests.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\LibraryManagement\\NUnitTest\\NUnitTests.cs",
+              "RelativeDocumentMoniker": "NUnitTest\\NUnitTests.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\LibraryManagement\\NUnitTest\\NUnitTests.cs",
+              "RelativeToolTip": "NUnitTest\\NUnitTests.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T06:42:07.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\LibraryManagement\\LibraryManagement\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryManagement\\Book.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\LibraryManagement\\LibraryManagement\\Book.cs",
+              "RelativeToolTip": "LibraryManagement\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T06:40:46.753Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

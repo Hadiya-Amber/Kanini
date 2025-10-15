@@ -1,0 +1,299 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\Tokens\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\service\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\service\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\repository\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\repository\\departmentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\interfaces\\idepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\interfaces\\idepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\dto\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\dto\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\models\\deptdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\models\\deptdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\tokens.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\tokens.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\migrations\\deptdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\migrations\\deptdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|c:\\users\\hp\\source\\repos\\tokens\\tokens\\migrations\\20250819115915_token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AAB825F-9584-45F7-814A-DE37B6F2C22A}|Tokens\\Tokens.csproj|solutionrelative:tokens\\migrations\\20250819115915_token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Interfaces\\IDepartment.cs",
+              "RelativeDocumentMoniker": "Tokens\\Interfaces\\IDepartment.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Interfaces\\IDepartment.cs",
+              "RelativeToolTip": "Tokens\\Interfaces\\IDepartment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T06:56:05.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Service\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "Tokens\\Service\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Service\\DepartmentService.cs",
+              "RelativeToolTip": "Tokens\\Service\\DepartmentService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T07:24:09.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TokenController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Controllers\\TokenController.cs",
+              "RelativeDocumentMoniker": "Tokens\\Controllers\\TokenController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Controllers\\TokenController.cs",
+              "RelativeToolTip": "Tokens\\Controllers\\TokenController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T12:12:36.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DepartmentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\DTO\\DepartmentDTO.cs",
+              "RelativeDocumentMoniker": "Tokens\\DTO\\DepartmentDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\DTO\\DepartmentDTO.cs",
+              "RelativeToolTip": "Tokens\\DTO\\DepartmentDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T09:08:24.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "Tokens\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "Tokens\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T12:00:16.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Tokens\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Models\\Department.cs",
+              "RelativeToolTip": "Tokens\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T11:42:35.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "Tokens\\DTO\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "Tokens\\DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T08:58:27.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DepartmentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Repository\\DepartmentRepo.cs",
+              "RelativeDocumentMoniker": "Tokens\\Repository\\DepartmentRepo.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Repository\\DepartmentRepo.cs",
+              "RelativeToolTip": "Tokens\\Repository\\DepartmentRepo.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T07:00:07.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DeptDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Models\\DeptDbContext.cs",
+              "RelativeDocumentMoniker": "Tokens\\Models\\DeptDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Models\\DeptDbContext.cs",
+              "RelativeToolTip": "Tokens\\Models\\DeptDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T11:43:24.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\appsettings.json",
+              "RelativeDocumentMoniker": "Tokens\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\appsettings.json",
+              "RelativeToolTip": "Tokens\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-19T11:56:18.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Program.cs",
+              "RelativeDocumentMoniker": "Tokens\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Program.cs",
+              "RelativeToolTip": "Tokens\\Program.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAwwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T11:56:10.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Tokens\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Tokens\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAkwFsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T12:09:29.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Tokens\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Models\\User.cs",
+              "RelativeToolTip": "Tokens\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T11:42:45.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Tokens.http",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Tokens.http",
+              "RelativeDocumentMoniker": "Tokens\\Tokens.http",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Tokens.http",
+              "RelativeToolTip": "Tokens\\Tokens.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-20T18:43:13.24Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\DTO\\UserDTO.cs",
+              "RelativeDocumentMoniker": "Tokens\\DTO\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\DTO\\UserDTO.cs",
+              "RelativeToolTip": "Tokens\\DTO\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T08:58:44.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DeptDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Migrations\\DeptDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Tokens\\Migrations\\DeptDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Migrations\\DeptDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Tokens\\Migrations\\DeptDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T12:57:27.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250819115915_token.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Migrations\\20250819115915_token.cs",
+              "RelativeDocumentMoniker": "Tokens\\Migrations\\20250819115915_token.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Tokens\\Tokens\\Migrations\\20250819115915_token.cs",
+              "RelativeToolTip": "Tokens\\Migrations\\20250819115915_token.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T11:59:15.883Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

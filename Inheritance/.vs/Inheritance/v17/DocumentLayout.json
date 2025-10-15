@@ -1,0 +1,319 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1EB95A73-0150-46D9-B158-DC8C04735522}|Interface\\Interface.csproj|c:\\users\\hp\\source\\repos\\inheritance\\interface\\parachute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EB95A73-0150-46D9-B158-DC8C04735522}|Interface\\Interface.csproj|solutionrelative:interface\\parachute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EB95A73-0150-46D9-B158-DC8C04735522}|Interface\\Interface.csproj|c:\\users\\hp\\source\\repos\\inheritance\\interface\\iopenable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EB95A73-0150-46D9-B158-DC8C04735522}|Interface\\Interface.csproj|solutionrelative:interface\\iopenable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EB95A73-0150-46D9-B158-DC8C04735522}|Interface\\Interface.csproj|c:\\users\\hp\\source\\repos\\inheritance\\interface\\interface.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1EB95A73-0150-46D9-B158-DC8C04735522}|Interface\\Interface.csproj|solutionrelative:interface\\interface.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEA9BD2-4623-4803-9212-D6E228AF3863}|Bank\\Bank.csproj|c:\\users\\hp\\source\\repos\\inheritance\\bank\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEA9BD2-4623-4803-9212-D6E228AF3863}|Bank\\Bank.csproj|solutionrelative:bank\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CEA9BD2-4623-4803-9212-D6E228AF3863}|Bank\\Bank.csproj|c:\\users\\hp\\source\\repos\\inheritance\\bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CEA9BD2-4623-4803-9212-D6E228AF3863}|Bank\\Bank.csproj|solutionrelative:bank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CC12B0-D770-48A5-B8A4-1EC07BD82D5D}|Inheritance\\Inheritance.csproj|c:\\users\\hp\\source\\repos\\inheritance\\inheritance\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CC12B0-D770-48A5-B8A4-1EC07BD82D5D}|Inheritance\\Inheritance.csproj|solutionrelative:inheritance\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CC12B0-D770-48A5-B8A4-1EC07BD82D5D}|Inheritance\\Inheritance.csproj|c:\\users\\hp\\source\\repos\\inheritance\\inheritance\\motorcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CC12B0-D770-48A5-B8A4-1EC07BD82D5D}|Inheritance\\Inheritance.csproj|solutionrelative:inheritance\\motorcycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF78A504-8850-481C-89C9-467CBFE7DDC2}|StudentRecords\\StudentRecords.csproj|c:\\users\\hp\\source\\repos\\inheritance\\studentrecords\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF78A504-8850-481C-89C9-467CBFE7DDC2}|StudentRecords\\StudentRecords.csproj|solutionrelative:studentrecords\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF78A504-8850-481C-89C9-467CBFE7DDC2}|StudentRecords\\StudentRecords.csproj|c:\\users\\hp\\source\\repos\\inheritance\\studentrecords\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF78A504-8850-481C-89C9-467CBFE7DDC2}|StudentRecords\\StudentRecords.csproj|solutionrelative:studentrecords\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82AEB67F-4E5E-4082-810D-D08B33661D14}|Game\\Game.csproj|c:\\users\\hp\\source\\repos\\inheritance\\game\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82AEB67F-4E5E-4082-810D-D08B33661D14}|Game\\Game.csproj|solutionrelative:game\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EB95A73-0150-46D9-B158-DC8C04735522}|Interface\\Interface.csproj|c:\\users\\hp\\source\\repos\\inheritance\\interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EB95A73-0150-46D9-B158-DC8C04735522}|Interface\\Interface.csproj|solutionrelative:interface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EB95A73-0150-46D9-B158-DC8C04735522}|Interface\\Interface.csproj|c:\\users\\hp\\source\\repos\\inheritance\\interface\\treasurebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EB95A73-0150-46D9-B158-DC8C04735522}|Interface\\Interface.csproj|solutionrelative:interface\\treasurebox.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82AEB67F-4E5E-4082-810D-D08B33661D14}|Game\\Game.csproj|c:\\users\\hp\\source\\repos\\inheritance\\game\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82AEB67F-4E5E-4082-810D-D08B33661D14}|Game\\Game.csproj|solutionrelative:game\\game.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CC12B0-D770-48A5-B8A4-1EC07BD82D5D}|Inheritance\\Inheritance.csproj|c:\\users\\hp\\source\\repos\\inheritance\\inheritance\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CC12B0-D770-48A5-B8A4-1EC07BD82D5D}|Inheritance\\Inheritance.csproj|solutionrelative:inheritance\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82AEB67F-4E5E-4082-810D-D08B33661D14}|Game\\Game.csproj|c:\\users\\hp\\source\\repos\\inheritance\\game\\gamewithtimelimit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82AEB67F-4E5E-4082-810D-D08B33661D14}|Game\\Game.csproj|solutionrelative:game\\gamewithtimelimit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{932F67E6-A08E-4142-B1B7-16FBFE170238}|ProductStructure\\ProductStructure.csproj|c:\\users\\hp\\source\\repos\\inheritance\\productstructure\\question3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{932F67E6-A08E-4142-B1B7-16FBFE170238}|ProductStructure\\ProductStructure.csproj|solutionrelative:productstructure\\question3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{932F67E6-A08E-4142-B1B7-16FBFE170238}|ProductStructure\\ProductStructure.csproj|c:\\users\\hp\\source\\repos\\inheritance\\productstructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{932F67E6-A08E-4142-B1B7-16FBFE170238}|ProductStructure\\ProductStructure.csproj|solutionrelative:productstructure\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88CC12B0-D770-48A5-B8A4-1EC07BD82D5D}|Inheritance\\Inheritance.csproj|c:\\users\\hp\\source\\repos\\inheritance\\inheritance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88CC12B0-D770-48A5-B8A4-1EC07BD82D5D}|Inheritance\\Inheritance.csproj|solutionrelative:inheritance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Interface",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Interface\\Interface.csproj",
+              "RelativeDocumentMoniker": "Interface\\Interface.csproj",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Interface\\Interface.csproj",
+              "RelativeToolTip": "Interface\\Interface.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-01T05:40:33.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Bank\\Program.cs",
+              "RelativeDocumentMoniker": "Bank\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Bank\\Program.cs",
+              "RelativeToolTip": "Bank\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T15:46:35.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "question3.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\ProductStructure\\question3.cs",
+              "RelativeDocumentMoniker": "ProductStructure\\question3.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\ProductStructure\\question3.cs",
+              "RelativeToolTip": "ProductStructure\\question3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T13:22:34.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\ProductStructure\\Program.cs",
+              "RelativeDocumentMoniker": "ProductStructure\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\ProductStructure\\Program.cs",
+              "RelativeToolTip": "ProductStructure\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T12:41:51.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\StudentRecords\\Student.cs",
+              "RelativeDocumentMoniker": "StudentRecords\\Student.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\StudentRecords\\Student.cs",
+              "RelativeToolTip": "StudentRecords\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T12:28:38.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\StudentRecords\\Program.cs",
+              "RelativeDocumentMoniker": "StudentRecords\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\StudentRecords\\Program.cs",
+              "RelativeToolTip": "StudentRecords\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T12:27:13.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Inheritance\\Car.cs",
+              "RelativeDocumentMoniker": "Inheritance\\Car.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Inheritance\\Car.cs",
+              "RelativeToolTip": "Inheritance\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T11:49:38.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Motorcycle.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Inheritance\\Motorcycle.cs",
+              "RelativeDocumentMoniker": "Inheritance\\Motorcycle.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Inheritance\\Motorcycle.cs",
+              "RelativeToolTip": "Inheritance\\Motorcycle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T11:50:31.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IOpenable.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Interface\\IOpenable.cs",
+              "RelativeDocumentMoniker": "Interface\\IOpenable.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Interface\\IOpenable.cs",
+              "RelativeToolTip": "Interface\\IOpenable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T17:11:35.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Parachute.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Interface\\Parachute.cs",
+              "RelativeDocumentMoniker": "Interface\\Parachute.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Interface\\Parachute.cs",
+              "RelativeToolTip": "Interface\\Parachute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T17:14:52.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Game\\Program.cs",
+              "RelativeDocumentMoniker": "Game\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Game\\Program.cs",
+              "RelativeToolTip": "Game\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T16:32:58.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Game.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Game\\Game.cs",
+              "RelativeDocumentMoniker": "Game\\Game.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Game\\Game.cs",
+              "RelativeToolTip": "Game\\Game.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T16:33:54.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Interface\\Program.cs",
+              "RelativeDocumentMoniker": "Interface\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Interface\\Program.cs",
+              "RelativeToolTip": "Interface\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T17:09:10.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Bank\\Account.cs",
+              "RelativeDocumentMoniker": "Bank\\Account.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Bank\\Account.cs",
+              "RelativeToolTip": "Bank\\Account.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wC0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T15:51:51.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GameWithTimeLimit.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Game\\GameWithTimeLimit.cs",
+              "RelativeDocumentMoniker": "Game\\GameWithTimeLimit.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Game\\GameWithTimeLimit.cs",
+              "RelativeToolTip": "Game\\GameWithTimeLimit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T16:38:42.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TreasureBox.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Interface\\TreasureBox.cs",
+              "RelativeDocumentMoniker": "Interface\\TreasureBox.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Interface\\TreasureBox.cs",
+              "RelativeToolTip": "Interface\\TreasureBox.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T17:14:34.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Inheritance\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Inheritance\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Inheritance\\Vehicle.cs",
+              "RelativeToolTip": "Inheritance\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T11:44:15.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Inheritance\\Program.cs",
+              "RelativeDocumentMoniker": "Inheritance\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Inheritance\\Inheritance\\Program.cs",
+              "RelativeToolTip": "Inheritance\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T11:41:58.362Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

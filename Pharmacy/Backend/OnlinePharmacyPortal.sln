@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlinePharmacyPortal.Core", "OnlinePharmacyPortal.Core\OnlinePharmacyPortal.Core.csproj", "{6F4E0A5E-75BE-474F-AFE2-C90E0521D8E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlinePharmacyPortal.Infrastructure", "OnlinePharmacyPortal.Infrastructure\OnlinePharmacyPortal.Infrastructure.csproj", "{0E97E238-88E5-45F8-A81B-53D978A6DB95}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlinePharmacyPortal.Services", "OnlinePharmacyPortal.Services\OnlinePharmacyPortal.Services.csproj", "{BB233D05-AAFB-46B1-92A7-92F4378C5A2B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlinePharmacyPortal.API", "OnlinePharmacyPortal.API\OnlinePharmacyPortal.API.csproj", "{3DF0199C-CDA0-4FB4-8010-C0084A4D8289}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlinePharmacyPortal.Tests", "OnlinePharmacyPortal.Tests\OnlinePharmacyPortal.Tests.csproj", "{84CB033A-5920-4F5F-8994-237257201D79}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlinePharmacyPortal.Tools", "OnlinePharmacyPortal.Tools\OnlinePharmacyPortal.Tools.csproj", "{09EE3A83-544B-408F-9140-32FE7AE07004}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F4E0A5E-75BE-474F-AFE2-C90E0521D8E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F4E0A5E-75BE-474F-AFE2-C90E0521D8E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F4E0A5E-75BE-474F-AFE2-C90E0521D8E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F4E0A5E-75BE-474F-AFE2-C90E0521D8E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0E97E238-88E5-45F8-A81B-53D978A6DB95}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E97E238-88E5-45F8-A81B-53D978A6DB95}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E97E238-88E5-45F8-A81B-53D978A6DB95}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E97E238-88E5-45F8-A81B-53D978A6DB95}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB233D05-AAFB-46B1-92A7-92F4378C5A2B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB233D05-AAFB-46B1-92A7-92F4378C5A2B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB233D05-AAFB-46B1-92A7-92F4378C5A2B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB233D05-AAFB-46B1-92A7-92F4378C5A2B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3DF0199C-CDA0-4FB4-8010-C0084A4D8289}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3DF0199C-CDA0-4FB4-8010-C0084A4D8289}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3DF0199C-CDA0-4FB4-8010-C0084A4D8289}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3DF0199C-CDA0-4FB4-8010-C0084A4D8289}.Release|Any CPU.Build.0 = Release|Any CPU
+		{84CB033A-5920-4F5F-8994-237257201D79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{84CB033A-5920-4F5F-8994-237257201D79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{84CB033A-5920-4F5F-8994-237257201D79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{84CB033A-5920-4F5F-8994-237257201D79}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09EE3A83-544B-408F-9140-32FE7AE07004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09EE3A83-544B-408F-9140-32FE7AE07004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09EE3A83-544B-408F-9140-32FE7AE07004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09EE3A83-544B-408F-9140-32FE7AE07004}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {95EE7602-3A7B-44D4-A4C9-B8FBC2B5EE99}
+	EndGlobalSection
+EndGlobal

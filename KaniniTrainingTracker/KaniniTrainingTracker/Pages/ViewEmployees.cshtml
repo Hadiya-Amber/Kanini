@@ -1,0 +1,32 @@
+﻿@page
+@model ViewEmployeesModel
+@{
+    ViewData["Title"] = "Employees for Session";
+}
+
+<h2>Employees who attended @Model.Title</h2>
+
+@if (Model.Employees.Count == 0)
+{
+    <p>No employees found or invalid session.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Department</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var emp in Model.Employees)
+            {
+                <tr>
+                    <td>@emp.Name</td>
+                    <td>@emp.Department</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

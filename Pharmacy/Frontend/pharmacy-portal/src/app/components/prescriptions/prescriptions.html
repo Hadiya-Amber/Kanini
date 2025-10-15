@@ -1,0 +1,83 @@
+<div class="row">
+  <div class="col-12">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <h2><i class="bi bi-file-medical me-2"></i>Prescriptions</h2>
+      <button class="btn btn-outline-primary" (click)="loadPrescriptions()">
+        <i class="bi bi-arrow-clockwise"></i> Refresh
+      </button>
+    </div>
+    
+    
+    <!-- Upload Form - Only for Customers -->
+    <div class="card mb-4 border-0 shadow-sm" *ngIf="isCustomer">
+      <div class="card-header border-0" style="background: linear-gradient(135deg, #43A047, #66BB6A); color: white;">
+        <h5 class="mb-0 fw-bold"><i class="bi bi-cloud-upload me-2"></i>Upload Prescription</h5>
+      </div>
+      <div class="card-body p-4" style="background: #FFFFFF;">
+        <form (ngSubmit)="uploadPrescription()">
+          <div class="mb-3">
+            <label class="form-label">Select File</label>
+            <input type="file" class="form-control" (change)="onFileSelect($event)" accept=".pdf,.jpg,.png">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Notes (Optional)</label>
+            <textarea class="form-control" [(ngModel)]="notes" name="notes" rows="3" placeholder="Add any notes about this prescription..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" [disabled]="!selectedFile || uploading">
+            <span *ngIf="uploading" class="spinner-border spinner-border-sm me-2"></span>
+            Upload
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Prescriptions List -->
+    <div class="card border-0 shadow-sm">
+      <div class="card-header border-0" style="background: #F4F6F8;">
+        <h5 class="mb-0 fw-bold text-dark"><i class="bi bi-list-ul me-2"></i>My Prescriptions</h5>
+      </div>
+      <div class="card-body p-0">
+        <div class="table-responsive">
+          <table class="table table-hover mb-0">
+        <thead>
+          <tr>
+            <th>File Name</th>
+            <th>Upload Date</th>
+            <th>Status</th>
+            <th>Verified By</th>
+            <th>Remarks</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let prescription of prescriptions">
+            <td>{{ getFileName(prescription?.fileName) }}</td>
+            <td>{{ prescription?.uploadedDate | date }}</td>
+            <td>
+              <span class="badge" [ngClass]="getStatusClass(prescription)">{{ getStatusText(prescription) }}</span>
+            </td>
+            <td>{{ prescription?.verifiedByName || '-' }}</td>
+            <td>{{ prescription?.remarks || '-' }}</td>
+            <td>
+              <button class="btn btn-sm btn-outline-primary me-2" (click)="viewFile(prescription.id)" *ngIf="prescription?.id">
+                <i class="bi bi-eye"></i>
+              </button>
+              <button *ngIf="isPharmacist && prescription && prescription.status === 'Pending'" class="btn btn-sm btn-success me-1" (click)="verifyPrescription(prescription.id, true)">
+                <i class="bi bi-check"></i>
+              </button>
+              <button *ngIf="isPharmacist && prescription && prescription.status === 'Pending'" class="btn btn-sm btn-danger" (click)="verifyPrescription(prescription.id, false)">
+                <i class="bi bi-x"></i>
+              </button>
+            </td>
+          </tr>
+        </tbody>
+          </table>
+          
+        </div>
+          
+      </div>
+    </div>
+  </div>
+
+</div>
+<div style="padding-bottom: 120px;"></div>

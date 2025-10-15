@@ -1,0 +1,40 @@
+﻿@page
+@model SessionReportModel
+@{
+    ViewData["Title"] = "Session Report";
+}
+
+<h2>📄 Report for @Model.Session?.Title</h2>
+
+@if (Model.Session != null)
+{
+    <p><strong>Category:</strong> @Model.Session.Category</p>
+    <p><strong>Date:</strong> @Model.Session.Date.ToShortDateString()</p>
+}
+
+@if (Model.Attendees.Count == 0)
+{
+    <p>No attendees found for this session.</p>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Department</th>
+                <th>Score</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var a in Model.Attendees)
+            {
+                <tr>
+                    <td>@a.Employee.Name</td>
+                    <td>@a.Employee.Department</td>
+                    <td>@a.Score</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

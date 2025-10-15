@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\Assessment\Filehandling\bin\Debug\net8.0\Filehandling.exe
+C:\Users\HP\Source\Repos\Assessment\Filehandling\bin\Debug\net8.0\Filehandling.deps.json
+C:\Users\HP\Source\Repos\Assessment\Filehandling\bin\Debug\net8.0\Filehandling.runtimeconfig.json
+C:\Users\HP\Source\Repos\Assessment\Filehandling\bin\Debug\net8.0\Filehandling.dll
+C:\Users\HP\Source\Repos\Assessment\Filehandling\bin\Debug\net8.0\Filehandling.pdb
+C:\Users\HP\Source\Repos\Assessment\Filehandling\obj\Debug\net8.0\Filehandling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\Assessment\Filehandling\obj\Debug\net8.0\Filehandling.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\Assessment\Filehandling\obj\Debug\net8.0\Filehandling.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\Assessment\Filehandling\obj\Debug\net8.0\Filehandling.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\Assessment\Filehandling\obj\Debug\net8.0\Filehandling.dll
+C:\Users\HP\Source\Repos\Assessment\Filehandling\obj\Debug\net8.0\refint\Filehandling.dll
+C:\Users\HP\Source\Repos\Assessment\Filehandling\obj\Debug\net8.0\Filehandling.pdb
+C:\Users\HP\Source\Repos\Assessment\Filehandling\obj\Debug\net8.0\Filehandling.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\Assessment\Filehandling\obj\Debug\net8.0\ref\Filehandling.dll

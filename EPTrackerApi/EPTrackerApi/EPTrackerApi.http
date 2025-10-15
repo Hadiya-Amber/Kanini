@@ -1,0 +1,6 @@
+@EPTrackerApi_HostAddress = http://localhost:5164
+
+GET {{EPTrackerApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

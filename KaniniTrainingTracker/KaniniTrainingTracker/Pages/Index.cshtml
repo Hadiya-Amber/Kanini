@@ -1,0 +1,41 @@
+﻿@page
+@model IndexModel
+<div class="mb-3">
+    <a asp-page="/TopScorers" class="btn btn-warning">
+        🏆 View Top Scorers
+    </a>
+</div>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Category</th>
+            <th>Date</th>
+            <th>Actions</th> <!-- New column -->
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var session in Model.Sessions)
+        {
+            <tr>
+                <td>@session.Title</td>
+                <td>@session.Category</td>
+                <td>@session.Date.ToShortDateString()</td>
+                <td>
+                    <a asp-page="/ViewEmployees"
+                       asp-route-title="@session.Title"
+                       class="btn btn-primary btn-sm">
+                        View Attendees
+                    </a>
+                    <a asp-page="/SessionReport"
+                       asp-route-sessionid="@session.SessionID"
+                       class="btn btn-info btn-sm">
+                        📄 Session Report
+                    </a>
+
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

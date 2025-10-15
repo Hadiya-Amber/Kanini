@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\Form\Max_sbyte\bin\Debug\net8.0\Max_sbyte.exe
+C:\Users\HP\Source\Repos\Form\Max_sbyte\bin\Debug\net8.0\Max_sbyte.deps.json
+C:\Users\HP\Source\Repos\Form\Max_sbyte\bin\Debug\net8.0\Max_sbyte.runtimeconfig.json
+C:\Users\HP\Source\Repos\Form\Max_sbyte\bin\Debug\net8.0\Max_sbyte.dll
+C:\Users\HP\Source\Repos\Form\Max_sbyte\bin\Debug\net8.0\Max_sbyte.pdb
+C:\Users\HP\Source\Repos\Form\Max_sbyte\obj\Debug\net8.0\Max_sbyte.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\Form\Max_sbyte\obj\Debug\net8.0\Max_sbyte.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\Form\Max_sbyte\obj\Debug\net8.0\Max_sbyte.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\Form\Max_sbyte\obj\Debug\net8.0\Max_sbyte.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\Form\Max_sbyte\obj\Debug\net8.0\Max_sbyte.dll
+C:\Users\HP\Source\Repos\Form\Max_sbyte\obj\Debug\net8.0\refint\Max_sbyte.dll
+C:\Users\HP\Source\Repos\Form\Max_sbyte\obj\Debug\net8.0\Max_sbyte.pdb
+C:\Users\HP\Source\Repos\Form\Max_sbyte\obj\Debug\net8.0\Max_sbyte.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\Form\Max_sbyte\obj\Debug\net8.0\ref\Max_sbyte.dll

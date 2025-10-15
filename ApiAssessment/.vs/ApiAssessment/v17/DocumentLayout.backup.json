@@ -1,0 +1,298 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\servive\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\servive\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\controllers\\projectcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\servive\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\servive\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\interface\\iproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\interface\\iproject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\servive\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\servive\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\interface\\iemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\interface\\iemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\interface\\idepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\interface\\idepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\data\\empdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\data\\empdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\models\\emppro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\models\\emppro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|c:\\users\\hp\\source\\repos\\apiassessment\\apiassessment\\migrations\\20250902094021_emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25C7BE0B-4219-43F7-9AAE-B2E394F3B3B9}|ApiAssessment\\ApiAssessment.csproj|solutionrelative:apiassessment\\migrations\\20250902094021_emp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Models\\Project.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Models\\Project.cs",
+              "RelativeToolTip": "ApiAssessment\\Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:12:08.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "ApiAssessment\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:44:29.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProjectService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Servive\\ProjectService.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Servive\\ProjectService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Servive\\ProjectService.cs",
+              "RelativeToolTip": "ApiAssessment\\Servive\\ProjectService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:01:27.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjectController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Controllers\\ProjectController.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Controllers\\ProjectController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Controllers\\ProjectController.cs",
+              "RelativeToolTip": "ApiAssessment\\Controllers\\ProjectController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:17:32.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Servive\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Servive\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Servive\\DepartmentService.cs",
+              "RelativeToolTip": "ApiAssessment\\Servive\\DepartmentService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA8wCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:00:54.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "ApiAssessment\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:06:31.89Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\appsettings.json",
+              "RelativeDocumentMoniker": "ApiAssessment\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\appsettings.json",
+              "RelativeToolTip": "ApiAssessment\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-02T09:36:30.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Program.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Program.cs",
+              "RelativeToolTip": "ApiAssessment\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:39:01.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Models\\Department.cs",
+              "RelativeToolTip": "ApiAssessment\\Models\\Department.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:11:39.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Interface\\IEmployee.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Interface\\IEmployee.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Interface\\IEmployee.cs",
+              "RelativeToolTip": "ApiAssessment\\Interface\\IEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:49:44.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Interface\\IDepartment.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Interface\\IDepartment.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Interface\\IDepartment.cs",
+              "RelativeToolTip": "ApiAssessment\\Interface\\IDepartment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:50:02.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IProject.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Interface\\IProject.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Interface\\IProject.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Interface\\IProject.cs",
+              "RelativeToolTip": "ApiAssessment\\Interface\\IProject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:50:21.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Servive\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Servive\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Servive\\EmployeeService.cs",
+              "RelativeToolTip": "ApiAssessment\\Servive\\EmployeeService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwCIAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:00:21.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Models\\Employee.cs",
+              "RelativeToolTip": "ApiAssessment\\Models\\Employee.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:11:54.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250902094021_emp.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Migrations\\20250902094021_emp.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Migrations\\20250902094021_emp.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Migrations\\20250902094021_emp.cs",
+              "RelativeToolTip": "ApiAssessment\\Migrations\\20250902094021_emp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:40:22.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmpDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Data\\EmpDbContext.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Data\\EmpDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Data\\EmpDbContext.cs",
+              "RelativeToolTip": "ApiAssessment\\Data\\EmpDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:25:55.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmpPro.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Models\\EmpPro.cs",
+              "RelativeDocumentMoniker": "ApiAssessment\\Models\\EmpPro.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\ApiAssessment\\ApiAssessment\\Models\\EmpPro.cs",
+              "RelativeToolTip": "ApiAssessment\\Models\\EmpPro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T09:20:33.469Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

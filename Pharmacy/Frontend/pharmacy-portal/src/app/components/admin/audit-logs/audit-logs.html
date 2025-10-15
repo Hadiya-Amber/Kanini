@@ -1,0 +1,53 @@
+<div class="row">
+  <div class="col-12">
+    <h2><i class="bi bi-clipboard-data me-2"></i>Audit Logs</h2>
+    
+    <div class="mb-3">
+      <label class="form-label">Select Table:</label>
+      <select class="form-select" [(ngModel)]="selectedTable" (change)="loadLogs()">
+        <option value="User">Users</option>
+        <option value="Medicine">Medicines</option>
+        <option value="Category">Categories</option>
+        <option value="Order">Orders</option>
+      </select>
+    </div>
+    
+    <div class="table-responsive">
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Table Name</th>
+            <th>Action</th>
+            <th>Changed By</th>
+            <th>Date</th>
+            <th>Old Values</th>
+            <th>New Values</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let log of auditLogs">
+            <td>{{ log.id }}</td>
+            <td>{{ log.tableName }}</td>
+            <td>
+              <span class="badge" [ngClass]="getActionClass(log.action)">{{ log.action }}</span>
+            </td>
+            <td>{{ log.changedBy }}</td>
+            <td>{{ log.createdDate | date:'short' }}</td>
+            <td>
+              <button class="btn btn-sm btn-outline-info" (click)="viewOldValues(log.oldValues)" [disabled]="!log.oldValues">
+                <i class="bi bi-eye"></i>
+              </button>
+            </td>
+            <td>
+              <button class="btn btn-sm btn-outline-success" (click)="viewNewValues(log.newValues)" [disabled]="!log.newValues">
+                <i class="bi bi-eye"></i>
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+      <br><br><br><br>
+  </div>
+</div>

@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\bin\Debug\net8.0\StudentRecords.exe
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\bin\Debug\net8.0\StudentRecords.deps.json
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\bin\Debug\net8.0\StudentRecords.runtimeconfig.json
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\bin\Debug\net8.0\StudentRecords.dll
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\bin\Debug\net8.0\StudentRecords.pdb
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\obj\Debug\net8.0\StudentRecords.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\obj\Debug\net8.0\StudentRecords.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\obj\Debug\net8.0\StudentRecords.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\obj\Debug\net8.0\StudentRecords.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\obj\Debug\net8.0\StudentRecords.dll
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\obj\Debug\net8.0\refint\StudentRecords.dll
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\obj\Debug\net8.0\StudentRecords.pdb
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\obj\Debug\net8.0\StudentRecords.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\Inheritance\StudentRecords\obj\Debug\net8.0\ref\StudentRecords.dll

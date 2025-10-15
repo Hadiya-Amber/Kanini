@@ -1,0 +1,137 @@
+<div class="container-fluid py-4">
+  <div class="row">
+    <div class="col-12">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="text-emerald mb-0"><i class="bi bi-geo-alt me-2"></i>My Addresses</h2>
+        <button class="btn btn-primary" (click)="showAddForm = !showAddForm">
+          <i class="bi bi-plus-circle me-2"></i>Add Address
+        </button>
+      </div>
+
+      <!-- Add/Edit Address Form -->
+      <div class="card mb-4" *ngIf="showAddForm">
+        <div class="card-header">
+          <h5 class="mb-0">{{ editingId ? 'Edit' : 'Add New' }} Address</h5>
+        </div>
+        <div class="card-body">
+          <form [formGroup]="addressForm" (ngSubmit)="onSubmit()">
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Label *</label>
+                <input type="text" class="form-control" formControlName="label" placeholder="e.g., Home, Office"
+                       [class.is-invalid]="addressForm.get('label')?.invalid && addressForm.get('label')?.touched">
+                <div class="invalid-feedback" *ngIf="addressForm.get('label')?.invalid && addressForm.get('label')?.touched">
+                  <div *ngIf="addressForm.get('label')?.errors?.['required']">Label is required</div>
+                  <div *ngIf="addressForm.get('label')?.errors?.['minlength']">Label must be at least 2 characters</div>
+                </div>
+              </div>
+              <div class="col-md-6 mb-3">
+                <label class="form-label">Country *</label>
+                <input type="text" class="form-control" formControlName="country"
+                       [class.is-invalid]="addressForm.get('country')?.invalid && addressForm.get('country')?.touched">
+                <div class="invalid-feedback" *ngIf="addressForm.get('country')?.invalid && addressForm.get('country')?.touched">
+                  <div *ngIf="addressForm.get('country')?.errors?.['required']">Country is required</div>
+                </div>
+              </div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Street Address *</label>
+              <input type="text" class="form-control" formControlName="street" placeholder="House/Flat No., Street Name"
+                     [class.is-invalid]="addressForm.get('street')?.invalid && addressForm.get('street')?.touched">
+              <div class="invalid-feedback" *ngIf="addressForm.get('street')?.invalid && addressForm.get('street')?.touched">
+                <div *ngIf="addressForm.get('street')?.errors?.['required']">Street address is required</div>
+                <div *ngIf="addressForm.get('street')?.errors?.['minlength']">Street address must be at least 5 characters</div>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-md-4 mb-3">
+                <label class="form-label">City *</label>
+                <input type="text" class="form-control" formControlName="city"
+                       [class.is-invalid]="addressForm.get('city')?.invalid && addressForm.get('city')?.touched">
+                <div class="invalid-feedback" *ngIf="addressForm.get('city')?.invalid && addressForm.get('city')?.touched">
+                  <div *ngIf="addressForm.get('city')?.errors?.['required']">City is required</div>
+                  <div *ngIf="addressForm.get('city')?.errors?.['minlength']">City must be at least 2 characters</div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-3">
+                <label class="form-label">State *</label>
+                <input type="text" class="form-control" formControlName="state"
+                       [class.is-invalid]="addressForm.get('state')?.invalid && addressForm.get('state')?.touched">
+                <div class="invalid-feedback" *ngIf="addressForm.get('state')?.invalid && addressForm.get('state')?.touched">
+                  <div *ngIf="addressForm.get('state')?.errors?.['required']">State is required</div>
+                  <div *ngIf="addressForm.get('state')?.errors?.['minlength']">State must be at least 2 characters</div>
+                </div>
+              </div>
+              <div class="col-md-4 mb-3">
+                <label class="form-label">Postal Code *</label>
+                <input type="text" class="form-control" formControlName="postalCode" placeholder="6-digit PIN code"
+                       [class.is-invalid]="addressForm.get('postalCode')?.invalid && addressForm.get('postalCode')?.touched">
+                <div class="invalid-feedback" *ngIf="addressForm.get('postalCode')?.invalid && addressForm.get('postalCode')?.touched">
+                  <div *ngIf="addressForm.get('postalCode')?.errors?.['required']">Postal code is required</div>
+                  <div *ngIf="addressForm.get('postalCode')?.errors?.['pattern']">Please enter a valid 6-digit postal code</div>
+                </div>
+              </div>
+            </div>
+            <div class="form-check mb-3">
+              <input class="form-check-input" type="checkbox" formControlName="isDefault">
+              <label class="form-check-label">Set as default address</label>
+            </div>
+            <div class="d-flex gap-2">
+              <button type="submit" class="btn btn-success" [disabled]="addressForm.invalid">
+                <i class="bi bi-check-circle me-2"></i>{{ editingId ? 'Update' : 'Add' }} Address
+              </button>
+              <button type="button" class="btn btn-secondary" (click)="resetForm()">
+                <i class="bi bi-x-circle me-2"></i>Cancel
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Addresses List -->
+      <div class="row">
+        <div class="col-md-6 mb-3" *ngFor="let address of addresses">
+          <div class="card h-100" [class.border-success]="address.isDefault">
+            <div class="card-header d-flex justify-content-between align-items-center">
+              <h6 class="mb-0">
+                <i class="bi bi-geo-alt me-2"></i>{{ address.label }}
+                <span class="badge bg-success ms-2" *ngIf="address.isDefault">Default</span>
+              </h6>
+              <div class="dropdown">
+                <button class="btn btn-sm btn-outline-secondary dropdown-toggle" data-bs-toggle="dropdown">
+                  <i class="bi bi-three-dots"></i>
+                </button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" (click)="viewAddress(address)">
+                    <i class="bi bi-eye me-2"></i>View
+                  </a></li>
+                  <li><a class="dropdown-item" (click)="editAddress(address)">
+                    <i class="bi bi-pencil me-2"></i>Edit
+                  </a></li>
+                  <li><a class="dropdown-item" (click)="setDefault(address.id)" *ngIf="!address.isDefault">
+                    <i class="bi bi-star me-2"></i>Set as Default
+                  </a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item text-danger" (click)="deleteAddress(address.id)">
+                    <i class="bi bi-trash me-2"></i>Delete
+                  </a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="card-body">
+              <p class="mb-1">{{ address.street }}</p>
+              <p class="mb-1">{{ address.city }}, {{ address.state }} {{ address.postalCode }}</p>
+              <p class="mb-0 text-muted">{{ address.country }}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center py-5" *ngIf="addresses.length === 0">
+        <i class="bi bi-geo-alt display-1 text-muted"></i>
+        <h4 class="text-muted mt-3">No addresses found</h4>
+        <p class="text-muted">Add your first delivery address to get started</p>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,73 @@
+<div class="container-fluid" style="background: #F4F6F8; min-height: 100vh; padding: 2rem 0;">
+  <div class="row">
+    <div class="col-12">
+      <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold" style="color: #37474F;"><i class="bi bi-capsule me-3" style="color: #43A047;"></i>Browse Medicines</h2>
+        <div class="badge" style="background: #0288D1; font-size: 0.9rem; padding: 8px 16px;">{{ filteredMedicines.length }} Available</div>
+      </div>
+    
+      <!-- Search Bar -->
+      <div class="card border-0 shadow-sm mb-4">
+        <div class="card-header border-0" style="background: linear-gradient(135deg, #43A047, #66BB6A); color: white;">
+          <h5 class="mb-0 fw-bold"><i class="bi bi-search me-2"></i>Find Your Medicine</h5>
+        </div>
+        <div class="card-body p-4">
+          <div class="input-group input-group-lg">
+            <span class="input-group-text border-0" style="background: #F4F6F8; color: #43A047;"><i class="bi bi-search"></i></span>
+            <input type="text" class="form-control border-start-0" placeholder="Search by medicine name or description..." 
+                   [(ngModel)]="searchTerm" (input)="onSearch()" autofocus style="border-radius: 0 12px 12px 0;">
+          </div>
+          <small class="text-muted mt-3 d-block"><i class="bi bi-info-circle me-1"></i>Type at least 2 characters to search</small>
+        </div>
+      </div>
+    
+      <!-- Results Info -->
+      <div class="alert border-0 mb-4" *ngIf="searchTerm" style="background: rgba(67, 160, 71, 0.1); color: #43A047;">
+        <i class="bi bi-check-circle me-2"></i>
+        Found <strong>{{ filteredMedicines.length }}</strong> medicine(s) for "<strong>{{ searchTerm }}</strong>"
+      </div>
+    
+    <!-- No Results Message -->
+    <div class="text-center py-5" *ngIf="searchTerm && filteredMedicines.length === 0">
+      <i class="bi bi-search display-1 text-muted mb-3"></i>
+      <h4 class="text-muted">No medicines found</h4>
+      <p class="text-muted">Try searching with different keywords</p>
+    </div>
+    
+    <!-- Initial State Message -->
+    <div class="text-center py-5" *ngIf="!searchTerm && filteredMedicines.length === 0">
+      <i class="bi bi-capsule display-1 mb-3" style="color: var(--primary-teal);"></i>
+      <h4 style="color: var(--text-gray);">Search for Medicines</h4>
+      <p class="text-muted">Use the search bar above to find medicines by name or description</p>
+    </div>
+    
+      <div class="row g-4" *ngIf="filteredMedicines.length > 0">
+        <div class="col-lg-3 col-md-4 col-sm-6" *ngFor="let medicine of filteredMedicines">
+          <div class="card h-100 border-0 shadow-sm" style="transition: all 0.3s ease;" (mouseenter)="onCardHover($event)" (mouseleave)="onCardLeave($event)">
+            <div class="position-relative">
+              <img *ngIf="medicine.imageData" [src]="'data:image/jpeg;base64,' + medicine.imageData" 
+                   class="card-img-top" style="height: 200px; object-fit: cover; border-radius: 16px 16px 0 0;" [alt]="medicine.name">
+              <div *ngIf="!medicine.imageData" class="d-flex align-items-center justify-content-center" style="height: 200px; background: linear-gradient(135deg, #F4F6F8, #E8F5E8); border-radius: 16px 16px 0 0;">
+                <i class="bi bi-capsule" style="font-size: 3rem; color: #43A047; opacity: 0.3;"></i>
+              </div>
+              <div class="position-absolute top-0 end-0 m-3">
+                <span class="badge" style="background: #43A047; font-size: 0.8rem;">{{ medicine.categoryName }}</span>
+              </div>
+            </div>
+            <div class="card-body p-4">
+              <h5 class="card-title fw-bold" style="color: #37474F;">{{ medicine.name }}</h5>
+              <p class="card-text text-muted small">{{ medicine.description }}</p>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold" style="color: #0288D1; font-size: 1.4rem;">₹{{ medicine.price }}</span>
+                <button class="btn" (click)="addToCart(medicine)" style="background: #66BB6A; color: white; border-radius: 12px; font-weight: 500; padding: 8px 16px;">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+      <br><br><br><br>
+  </div>
+</div>

@@ -1,0 +1,77 @@
+<div class="row">
+  <div class="col-12">
+    <h2><i class="bi bi-cart-check me-2"></i>Orders</h2>
+    <div class="table-responsive">
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Date</th>
+            <th>Total</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let order of orders">
+            <td>#{{ order.id }}</td>
+            <td>{{ order.orderDate | date }}</td>
+            <td>₹{{ order.totalAmount }}</td>
+            <td>
+              <span class="badge" [ngClass]="getStatusClass(order.status)">{{ getStatusText(order.status) }}</span>
+            </td>
+            <td>
+              <button class="btn btn-sm btn-outline-primary me-1" (click)="viewOrder(order.id)">
+                <i class="bi bi-eye"></i>
+              </button>
+              <!-- Customer: Request Cancellation -->
+              <button *ngIf="canRequestCancellation(order)" class="btn btn-sm btn-warning me-1" (click)="requestCancellation(order.id)">
+                <i class="bi bi-exclamation-triangle"></i> Request Cancel
+              </button>
+              
+              <!-- Customer: Show status info for non-actionable orders -->
+              <span *ngIf="!canRequestCancellation(order) && !isAdmin && !isPharmacist" class="text-muted">
+                <span *ngIf="order.status === 0" class="text-warning"><i class="bi bi-clock"></i> Order Placed</span>
+                <span *ngIf="order.status === 1" class="text-info"><i class="bi bi-check-circle"></i> Order Verified</span>
+                <span *ngIf="order.status === 2" class="text-primary"><i class="bi bi-truck"></i> Order Shipped</span>
+                <span *ngIf="order.status === 3" class="text-success"><i class="bi bi-check-circle-fill"></i> Order Delivered</span>
+                <span *ngIf="order.status === 4" class="text-danger"><i class="bi bi-x-circle"></i> Order Cancelled</span>
+                <span *ngIf="order.status === 5" class="text-warning"><i class="bi bi-clock"></i> Cancellation Pending</span>
+              </span>
+              
+              <!-- Pharmacist can verify placed orders -->
+              <button *ngIf="canVerify(order)" class="btn btn-sm btn-success me-1" (click)="updateStatus(order.id, 1)">
+                <i class="bi bi-check"></i> Verify
+              </button>
+              
+              <!-- Admin can ship verified orders -->
+              <button *ngIf="canShip(order)" class="btn btn-sm btn-primary me-1" (click)="updateStatus(order.id, 2)">
+                <i class="bi bi-truck"></i> Ship
+              </button>
+              
+              <!-- Admin can deliver shipped orders -->
+              <button *ngIf="canDeliver(order)" class="btn btn-sm btn-success me-1" (click)="updateStatus(order.id, 3)">
+                <i class="bi bi-check-circle"></i> Deliver
+              </button>
+              
+              <!-- Admin: Approve Cancellation -->
+              <button *ngIf="canApproveCancellation(order)" class="btn btn-sm btn-danger me-1" (click)="approveCancellation(order.id)">
+                <i class="bi bi-check"></i> Approve Cancel
+              </button>
+              
+              <!-- Admin: Status Dropdown -->
+              <select *ngIf="isAdmin && order.status < 4" class="form-select form-select-sm" style="width: auto; display: inline-block;" 
+                      [value]="order.status" (change)="updateStatus(order.id, +$any($event.target).value)">
+                <option value="0">Placed</option>
+                <option value="1">Verified</option>
+                <option value="2">Shipped</option>
+                <option value="3">Delivered</option>
+                <option value="4">Cancel</option>
+              </select>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

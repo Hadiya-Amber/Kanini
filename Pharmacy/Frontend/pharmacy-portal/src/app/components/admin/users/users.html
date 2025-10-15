@@ -1,0 +1,87 @@
+<div class="row">
+  <div class="col-12">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2><i class="bi bi-people me-2"></i>User Management</h2>
+      <button class="btn btn-success" (click)="createPharmacist()">
+        <i class="bi bi-plus-circle me-2"></i>Create Pharmacist
+      </button>
+    </div>
+    
+    <!-- Create Pharmacist Form -->
+    <div *ngIf="showCreateForm" class="card mb-4">
+      <div class="card-header bg-success text-white">
+        <h5 class="mb-0"><i class="bi bi-person-plus me-2"></i>Create New Pharmacist</h5>
+      </div>
+      <div class="card-body">
+        <form (ngSubmit)="submitPharmacist()" #pharmacistForm="ngForm">
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Full Name *</label>
+              <input type="text" class="form-control" [(ngModel)]="newPharmacist.name" name="name" required>
+            </div>
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Email *</label>
+              <input type="email" class="form-control" [(ngModel)]="newPharmacist.email" name="email" required>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Phone (10 digits) *</label>
+              <input type="text" class="form-control" [(ngModel)]="newPharmacist.phone" name="phone" required maxlength="10">
+            </div>
+            <div class="col-md-6 mb-3">
+              <label class="form-label">Temporary Password *</label>
+              <input type="password" class="form-control" [(ngModel)]="newPharmacist.password" name="password" required minlength="6">
+            </div>
+          </div>
+          <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-success" [disabled]="!pharmacistForm.form.valid">
+              <i class="bi bi-check-circle me-2"></i>Create Pharmacist
+            </button>
+            <button type="button" class="btn btn-secondary" (click)="cancelCreate()">
+              <i class="bi bi-x-circle me-2"></i>Cancel
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    
+    <div class="table-responsive">
+      <table class="table table-striped">
+        <thead style="background: #43A047;">
+          <tr>
+            <th style="color: white !important;">Name</th>
+            <th style="color: white !important;">Email</th>
+            <th style="color: white !important;">Role</th>
+            <th style="color: white !important;">Phone</th>
+            <th style="color: white !important;">Created Date</th>
+            <th style="color: white !important;">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let user of users">
+            <td>{{ user.name }}</td>
+            <td>{{ user.email }}</td>
+            <td>
+              <span class="badge" [ngClass]="getRoleClass(user.role)">{{ getRoleText(user.role) }}</span>
+            </td>
+            <td>{{ user.phone || '-' }}</td>
+            <td>{{ user.createdDate | date }}</td>
+            <td>
+              <button class="btn btn-sm btn-outline-primary me-2" (click)="viewUser(user.id)">
+                <i class="bi bi-eye"></i>
+              </button>
+              <button class="btn btn-sm btn-outline-warning me-2" (click)="editUser(user.id)">
+                <i class="bi bi-pencil"></i>
+              </button>
+              <button class="btn btn-sm btn-outline-danger" (click)="deleteUser(user.id)">
+                <i class="bi bi-trash"></i>
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <br><br><br><br>
+  </div>
+</div>

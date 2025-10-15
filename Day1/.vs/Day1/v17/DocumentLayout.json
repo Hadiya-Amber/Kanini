@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\Day1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C2643D-6A84-4360-BF73-C0B5B268753C}|Day1\\Day1.csproj|c:\\users\\hp\\source\\repos\\day1\\day1\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C2643D-6A84-4360-BF73-C0B5B268753C}|Day1\\Day1.csproj|solutionrelative:day1\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C2643D-6A84-4360-BF73-C0B5B268753C}|Day1\\Day1.csproj|c:\\users\\hp\\source\\repos\\day1\\day1\\age.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C2643D-6A84-4360-BF73-C0B5B268753C}|Day1\\Day1.csproj|solutionrelative:day1\\age.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C2643D-6A84-4360-BF73-C0B5B268753C}|Day1\\Day1.csproj|c:\\users\\hp\\source\\repos\\day1\\day1\\salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C2643D-6A84-4360-BF73-C0B5B268753C}|Day1\\Day1.csproj|solutionrelative:day1\\salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C2643D-6A84-4360-BF73-C0B5B268753C}|Day1\\Day1.csproj|c:\\users\\hp\\source\\repos\\day1\\day1\\mull.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C2643D-6A84-4360-BF73-C0B5B268753C}|Day1\\Day1.csproj|solutionrelative:day1\\mull.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0C2643D-6A84-4360-BF73-C0B5B268753C}|Day1\\Day1.csproj|c:\\users\\hp\\source\\repos\\day1\\day1\\positive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F0C2643D-6A84-4360-BF73-C0B5B268753C}|Day1\\Day1.csproj|solutionrelative:day1\\positive.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "age.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Day1\\Day1\\age.cs",
+              "RelativeDocumentMoniker": "Day1\\age.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Day1\\Day1\\age.cs",
+              "RelativeToolTip": "Day1\\age.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T13:05:04.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "salary.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Day1\\Day1\\salary.cs",
+              "RelativeDocumentMoniker": "Day1\\salary.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Day1\\Day1\\salary.cs",
+              "RelativeToolTip": "Day1\\salary.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T12:47:39.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Mull.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Day1\\Day1\\Mull.cs",
+              "RelativeDocumentMoniker": "Day1\\Mull.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Day1\\Day1\\Mull.cs",
+              "RelativeToolTip": "Day1\\Mull.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T12:39:53.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "positive.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Day1\\Day1\\positive.cs",
+              "RelativeDocumentMoniker": "Day1\\positive.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Day1\\Day1\\positive.cs",
+              "RelativeToolTip": "Day1\\positive.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T12:35:40.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Day1\\Day1\\main.cs",
+              "RelativeDocumentMoniker": "Day1\\main.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Day1\\Day1\\main.cs",
+              "RelativeToolTip": "Day1\\main.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T12:25:48.355Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

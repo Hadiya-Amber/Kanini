@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1747ADB1-AA9E-46A2-9597-C30CA8F52FB4}|Serialization\\Serialization.csproj|c:\\users\\hp\\source\\repos\\project\\serialization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1747ADB1-AA9E-46A2-9597-C30CA8F52FB4}|Serialization\\Serialization.csproj|solutionrelative:serialization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1747ADB1-AA9E-46A2-9597-C30CA8F52FB4}|Serialization\\Serialization.csproj|c:\\users\\hp\\source\\repos\\project\\serialization\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1747ADB1-AA9E-46A2-9597-C30CA8F52FB4}|Serialization\\Serialization.csproj|solutionrelative:serialization\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|c:\\users\\hp\\source\\repos\\project\\project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|solutionrelative:project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|c:\\users\\hp\\source\\repos\\project\\project\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|solutionrelative:project\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|c:\\users\\hp\\source\\repos\\project\\project\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|solutionrelative:project\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|c:\\users\\hp\\source\\repos\\project\\project\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|solutionrelative:project\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|c:\\users\\hp\\source\\repos\\project\\project\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|solutionrelative:project\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|c:\\users\\hp\\source\\repos\\project\\project\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|solutionrelative:project\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|c:\\users\\hp\\source\\repos\\project\\project\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CD9E726-C23D-46C8-85C5-2B10ADE5131B}|Project\\Project.csproj|solutionrelative:project\\iprintable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Project\\Serialization\\Account.cs",
+              "RelativeDocumentMoniker": "Serialization\\Account.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Project\\Serialization\\Account.cs",
+              "RelativeToolTip": "Serialization\\Account.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T05:46:58.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Project\\Serialization\\Program.cs",
+              "RelativeDocumentMoniker": "Serialization\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Project\\Serialization\\Program.cs",
+              "RelativeToolTip": "Serialization\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-07T05:45:56.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Items.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\Items.cs",
+              "RelativeDocumentMoniker": "Project\\Items.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\Items.cs",
+              "RelativeToolTip": "Project\\Items.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwBkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T17:19:05.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Trip.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\Trip.cs",
+              "RelativeDocumentMoniker": "Project\\Trip.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\Trip.cs",
+              "RelativeToolTip": "Project\\Trip.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T17:11:09.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Bus.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\Bus.cs",
+              "RelativeDocumentMoniker": "Project\\Bus.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\Bus.cs",
+              "RelativeToolTip": "Project\\Bus.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBcAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T17:08:03.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\User.cs",
+              "RelativeDocumentMoniker": "Project\\User.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\User.cs",
+              "RelativeToolTip": "Project\\User.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T16:57:59.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\Person.cs",
+              "RelativeDocumentMoniker": "Project\\Person.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\Person.cs",
+              "RelativeToolTip": "Project\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T16:52:08.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IPrintable.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\IPrintable.cs",
+              "RelativeDocumentMoniker": "Project\\IPrintable.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\IPrintable.cs",
+              "RelativeToolTip": "Project\\IPrintable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T16:49:53.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\Program.cs",
+              "RelativeDocumentMoniker": "Project\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\Project\\Project\\Program.cs",
+              "RelativeToolTip": "Project\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-05T14:42:31.979Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

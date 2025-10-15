@@ -1,0 +1,11 @@
+C:\Users\HP\Source\Repos\WindowsFormsApp1\WindowsFormsApp3\obj\Debug\StudentDetails.csproj.AssemblyReference.cache
+C:\Users\HP\Source\Repos\WindowsFormsApp1\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.Form1.resources
+C:\Users\HP\Source\Repos\WindowsFormsApp1\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.Properties.Resources.resources
+C:\Users\HP\Source\Repos\WindowsFormsApp1\WindowsFormsApp3\obj\Debug\StudentDetails.csproj.GenerateResource.cache
+C:\Users\HP\Source\Repos\WindowsFormsApp1\WindowsFormsApp3\obj\Debug\StudentDetails.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\WindowsFormsApp1\WindowsFormsApp3\bin\Debug\WindowsFormsApp3.exe.config
+C:\Users\HP\Source\Repos\WindowsFormsApp1\WindowsFormsApp3\bin\Debug\WindowsFormsApp3.exe
+C:\Users\HP\Source\Repos\WindowsFormsApp1\WindowsFormsApp3\bin\Debug\WindowsFormsApp3.pdb
+C:\Users\HP\Source\Repos\WindowsFormsApp1\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.exe
+C:\Users\HP\Source\Repos\WindowsFormsApp1\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.pdb
+C:\Users\HP\Source\Repos\WindowsFormsApp1\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.exe.config

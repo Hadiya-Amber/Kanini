@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C2FDD782-CB7A-4E06-ADE3-7E760F008B80}|APIDemo\\APIDemo.csproj|c:\\users\\hp\\source\\repos\\apidemo\\apidemo\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2FDD782-CB7A-4E06-ADE3-7E760F008B80}|APIDemo\\APIDemo.csproj|solutionrelative:apidemo\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2FDD782-CB7A-4E06-ADE3-7E760F008B80}|APIDemo\\APIDemo.csproj|c:\\users\\hp\\source\\repos\\apidemo\\apidemo\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2FDD782-CB7A-4E06-ADE3-7E760F008B80}|APIDemo\\APIDemo.csproj|solutionrelative:apidemo\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2FDD782-CB7A-4E06-ADE3-7E760F008B80}|APIDemo\\APIDemo.csproj|c:\\users\\hp\\source\\repos\\apidemo\\apidemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2FDD782-CB7A-4E06-ADE3-7E760F008B80}|APIDemo\\APIDemo.csproj|solutionrelative:apidemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2FDD782-CB7A-4E06-ADE3-7E760F008B80}|APIDemo\\APIDemo.csproj|c:\\users\\hp\\source\\repos\\apidemo\\apidemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2FDD782-CB7A-4E06-ADE3-7E760F008B80}|APIDemo\\APIDemo.csproj|solutionrelative:apidemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2FDD782-CB7A-4E06-ADE3-7E760F008B80}|APIDemo\\APIDemo.csproj|c:\\users\\hp\\source\\repos\\apidemo\\apidemo\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2FDD782-CB7A-4E06-ADE3-7E760F008B80}|APIDemo\\APIDemo.csproj|solutionrelative:apidemo\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2FDD782-CB7A-4E06-ADE3-7E760F008B80}|APIDemo\\APIDemo.csproj|c:\\users\\hp\\source\\repos\\apidemo\\apidemo\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2FDD782-CB7A-4E06-ADE3-7E760F008B80}|APIDemo\\APIDemo.csproj|solutionrelative:apidemo\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Models\\KaniniTrainingDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:APIDemo\\Models\\KaniniTrainingDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "APIDemo\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Models\\Category.cs",
+              "RelativeToolTip": "APIDemo\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:54:12.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "APIDemo\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Models\\Product.cs",
+              "RelativeToolTip": "APIDemo\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:46:17.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "APIDemo\\appsettings.json",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\appsettings.json",
+              "RelativeToolTip": "APIDemo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-11T11:23:55.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Program.cs",
+              "RelativeDocumentMoniker": "APIDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Program.cs",
+              "RelativeToolTip": "APIDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:22:11.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "APIDemo\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "APIDemo\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:20:01.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "APIDemo\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "APIDemo\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:19:26.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "KaniniTrainingDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Models\\KaniniTrainingDbContext.cs",
+              "RelativeDocumentMoniker": "APIDemo\\Models\\KaniniTrainingDbContext.cs",
+              "ToolTip": "C:\\Users\\HP\\Source\\Repos\\APIDemo\\APIDemo\\Models\\KaniniTrainingDbContext.cs",
+              "RelativeToolTip": "APIDemo\\Models\\KaniniTrainingDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T11:14:20.282Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

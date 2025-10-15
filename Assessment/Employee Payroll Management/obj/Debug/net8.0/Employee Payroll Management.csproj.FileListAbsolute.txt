@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\bin\Debug\net8.0\Employee Payroll Management.exe
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\bin\Debug\net8.0\Employee Payroll Management.deps.json
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\bin\Debug\net8.0\Employee Payroll Management.runtimeconfig.json
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\bin\Debug\net8.0\Employee Payroll Management.dll
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\bin\Debug\net8.0\Employee Payroll Management.pdb
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\obj\Debug\net8.0\Employee Payroll Management.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\obj\Debug\net8.0\Employee Payroll Management.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\obj\Debug\net8.0\Employee Payroll Management.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\obj\Debug\net8.0\Employee Payroll Management.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\obj\Debug\net8.0\Employee Payroll Management.dll
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\obj\Debug\net8.0\refint\Employee Payroll Management.dll
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\obj\Debug\net8.0\Employee Payroll Management.pdb
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\obj\Debug\net8.0\Employee Payroll Management.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\Assessment\Employee Payroll Management\obj\Debug\net8.0\ref\Employee Payroll Management.dll

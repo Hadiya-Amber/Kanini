@@ -1,0 +1,14 @@
+C:\Users\HP\Source\Repos\Form\Boolean\bin\Debug\net8.0\Boolean.exe
+C:\Users\HP\Source\Repos\Form\Boolean\bin\Debug\net8.0\Boolean.deps.json
+C:\Users\HP\Source\Repos\Form\Boolean\bin\Debug\net8.0\Boolean.runtimeconfig.json
+C:\Users\HP\Source\Repos\Form\Boolean\bin\Debug\net8.0\Boolean.dll
+C:\Users\HP\Source\Repos\Form\Boolean\bin\Debug\net8.0\Boolean.pdb
+C:\Users\HP\Source\Repos\Form\Boolean\obj\Debug\net8.0\Boolean.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Source\Repos\Form\Boolean\obj\Debug\net8.0\Boolean.AssemblyInfoInputs.cache
+C:\Users\HP\Source\Repos\Form\Boolean\obj\Debug\net8.0\Boolean.AssemblyInfo.cs
+C:\Users\HP\Source\Repos\Form\Boolean\obj\Debug\net8.0\Boolean.csproj.CoreCompileInputs.cache
+C:\Users\HP\Source\Repos\Form\Boolean\obj\Debug\net8.0\Boolean.dll
+C:\Users\HP\Source\Repos\Form\Boolean\obj\Debug\net8.0\refint\Boolean.dll
+C:\Users\HP\Source\Repos\Form\Boolean\obj\Debug\net8.0\Boolean.pdb
+C:\Users\HP\Source\Repos\Form\Boolean\obj\Debug\net8.0\Boolean.genruntimeconfig.cache
+C:\Users\HP\Source\Repos\Form\Boolean\obj\Debug\net8.0\ref\Boolean.dll
